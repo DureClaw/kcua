@@ -1,0 +1,20 @@
+{
+  "schema": "kcua-public-release-audit/1",
+  "source_tasks_sha256": "9f67489193101b28a9ce0ff4080e76fb27ba742a3eeedd6b6cf9912faa0b33d8",
+  "source_task_count": 253,
+  "public_task_count": 241,
+  "public_task_ids_sha256": "8375322705f83f7bb5a44d8e948862815e0df14a81e829317af3e7970cb031f8",
+  "public_tasks_sha256": "bebb61113009f4f72051fa8b30ef49c4ebff830e077ef3ecb37a1463578d5e29",
+  "excluded_terms_risk_count": 12,
+  "excluded_task_ids_sha256": "36a75ebc90f9154515e57ae783b86b2ff16bfe9cce642dda80cb72b7fdcac5f3",
+  "pii_pattern_hits": [],
+  "manual_review": "all source task sentences reviewed before generation; no actual-person name, contact, account, owner, or company-internal information found",
+  "sealed_evidence": {
+    "sealed_list_opened": false,
+    "noobs_meta_sealed_list_read": false,
+    "noobs_task_set_sha256": "cfa83bd490fe693f8d0d26c1a87ff56145013a517fc5b003b24366d145ffb56b",
+    "expansion_sealed_ids_sha256": "842d603b345d0fd28f79bc54b8e1bbd610eaecabe99588df5997139b4ebfc027",
+    "expansion_overlap_sealed_id": 0,
+    "note": "zero overlap is inherited from the precomputed expansion metadata; no sealed/evaluation list content was read in this release step"
+  }
+}
