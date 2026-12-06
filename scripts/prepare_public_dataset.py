@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
 """Build the standalone public K-CUA development dataset.
 
-This tool reads only the supplied development task file and public metadata.
-It never opens a sealed/evaluation ID list; sealed separation is evidenced by
-hash metadata produced before this release step.
+This tool reads only the supplied development task file.
+Sealed/evaluation files and their metadata are deliberately outside both its
+inputs and its output.
 """
 from __future__ import annotations
 
@@ -54,14 +54,10 @@ def strings(value: object):
 def main() -> None:
     ap = argparse.ArgumentParser()
     ap.add_argument("--tasks", type=Path, required=True)
-    ap.add_argument("--noobs-meta", type=Path, required=True)
-    ap.add_argument("--expansion-meta", type=Path, required=True)
     ap.add_argument("--out", type=Path, required=True)
     args = ap.parse_args()
 
     tasks = json.loads(args.tasks.read_text(encoding="utf-8"))
-    noobs_meta = json.loads(args.noobs_meta.read_text(encoding="utf-8"))
-    expansion_meta = json.loads(args.expansion_meta.read_text(encoding="utf-8"))
     kept, excluded, pii_hits = [], [], []
     for task in tasks:
         tid = str(task.get("id") or task.get("task_id") or "")
@@ -96,14 +92,7 @@ def main() -> None:
         "excluded_task_ids_sha256": sha_json(sorted(row["id"] for row in excluded)),
         "pii_pattern_hits": pii_hits,
         "manual_review": "all source task sentences reviewed before generation; no actual-person name, contact, account, owner, or company-internal information found",
-        "sealed_evidence": {
-            "sealed_list_opened": False,
-            "noobs_meta_sealed_list_read": noobs_meta.get("sealed_list_read"),
-            "noobs_task_set_sha256": noobs_meta.get("task_set_sha256"),
-            "expansion_sealed_ids_sha256": expansion_meta.get("sealed_sha256_sorted_ids"),
-            "expansion_overlap_sealed_id": (expansion_meta.get("overlap") or {}).get("sealed_id"),
-            "note": "zero overlap is inherited from the precomputed expansion metadata; no sealed/evaluation list content was read in this release step",
-        },
+        "release_scope": "development tasks only; no evaluation metadata is included",
     }
     (args.out / "tasks" / "DATASET-AUDIT.json").write_text(json.dumps(audit, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     print(json.dumps({"kept": len(kept), "excluded": len(excluded), "public_sha256": audit["public_tasks_sha256"]}, ensure_ascii=False))

@@ -21,7 +21,7 @@ Hugging Face dataset: <https://huggingface.co/datasets/DureClaw/kcua> (prepared;
 
 K-CUA measures browser agents on Korean websites with read-only information tasks. A task starts at a live public website and asks the agent to find, compare, or report information. Login, purchases, reservations, applications, CAPTCHA bypass, and browser fingerprint evasion are prohibited.
 
-This release contains 241 development tasks (`tasks/kcua-dev-public.json`). It starts from a 253-task site-checked development candidate and removes 12 tasks in the Naver, Coupang, TikTok, and Kakao-related site families selected by the owner. Its audit records that the sealed list was not read and that the precomputed source metadata reports zero sealed-ID overlap. It contains no screenshots, raw traces, browser profiles, cookies, credentials, or task answers. Live websites change; a run must timestamp its execution and must not treat a failed site as a model failure without reporting access conditions.
+This release contains 241 development tasks (`tasks/kcua-dev-public.json`). It starts from a 253-task site-checked development candidate and removes 12 tasks in the Naver, Coupang, TikTok, and Kakao-related site families selected by the owner. It contains no evaluation metadata, screenshots, raw traces, browser profiles, cookies, credentials, task answers, or benchmark results. Live websites change; a run must timestamp its execution and must not treat a failed site as a model failure without reporting access conditions.
 
 ## What is scored
 
@@ -69,11 +69,10 @@ K-CUA는 한국 사이트에서 브라우저 에이전트가 읽기 전용 정�
 ## 포함물
 
 - `tasks/kcua-dev-public.json`: 공개 개발 과제 241건
-- `tasks/DATASET-AUDIT.json`: 개인정보 검사·해시·봉인 분리 근거
+- `tasks/DATASET-AUDIT.json`: 개인정보 검사·공개 데이터 해시·공개 범위
 - `tasks/EXCLUDED-SITES.md`: 약관 주의 계열로 제외한 12건
 - `scoring/score.py`: HARD 채점기
 - `scripts/run-example.sh`: 실행 명령 템플릿
-- `results/RESULTS.md`: 공개 가능한 집계 결과의 초안
 
 봉인 점수 제출은 `SUBMISSION.md`를 따릅니다. Hugging Face 데이터셋 경로는 `https://huggingface.co/datasets/DureClaw/kcua`이며, DureClaw 조직 생성 뒤 데이터 파일만 올립니다.
 

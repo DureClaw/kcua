@@ -9,12 +9,5 @@
   "excluded_task_ids_sha256": "36a75ebc90f9154515e57ae783b86b2ff16bfe9cce642dda80cb72b7fdcac5f3",
   "pii_pattern_hits": [],
   "manual_review": "all source task sentences reviewed before generation; no actual-person name, contact, account, owner, or company-internal information found",
-  "sealed_evidence": {
-    "sealed_list_opened": false,
-    "noobs_meta_sealed_list_read": false,
-    "noobs_task_set_sha256": "cfa83bd490fe693f8d0d26c1a87ff56145013a517fc5b003b24366d145ffb56b",
-    "expansion_sealed_ids_sha256": "842d603b345d0fd28f79bc54b8e1bbd610eaecabe99588df5997139b4ebfc027",
-    "expansion_overlap_sealed_id": 0,
-    "note": "zero overlap is inherited from the precomputed expansion metadata; no sealed/evaluation list content was read in this release step"
-  }
+  "release_scope": "development tasks only; no evaluation metadata is included"
 }
