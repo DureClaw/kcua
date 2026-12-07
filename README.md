@@ -12,12 +12,17 @@ tags:
 pretty_name: K-CUA (draft)
 size_categories:
 - n<1K
+configs:
+- config_name: default
+  data_files:
+  - split: dev
+    path: tasks/kcua-dev-public.jsonl
 ---
 
 # K-CUA — Korean Computer-Use Agent Benchmark
 
 Repository: <https://github.com/DureClaw/kcua>  
-Hugging Face dataset: <https://huggingface.co/datasets/DureClaw/kcua> (prepared; upload follows creation of the DureClaw organization)
+Hugging Face dataset: <https://huggingface.co/datasets/DureClaw/kcua>
 
 K-CUA measures browser agents on Korean websites with read-only information tasks. A task starts at a live public website and asks the agent to find, compare, or report information. Login, purchases, reservations, applications, CAPTCHA bypass, and browser fingerprint evasion are prohibited.
 
@@ -74,7 +79,7 @@ K-CUA는 한국 사이트에서 브라우저 에이전트가 읽기 전용 정�
 - `scoring/score.py`: HARD 채점기
 - `scripts/run-example.sh`: 실행 명령 템플릿
 
-봉인 점수 제출은 `SUBMISSION.md`를 따릅니다. Hugging Face 데이터셋 경로는 `https://huggingface.co/datasets/DureClaw/kcua`이며, DureClaw 조직 생성 뒤 데이터 파일만 올립니다.
+봉인 점수 제출은 `SUBMISSION.md`를 따릅니다. Hugging Face 데이터셋: <https://huggingface.co/datasets/DureClaw/kcua> (뷰어용 `tasks/kcua-dev-public.jsonl`은 같은 241건을 필드만 맞춘 사본이며, 원본은 `tasks/kcua-dev-public.json`).
 
 ## 인용·재현 주의
 
