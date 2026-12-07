@@ -2,12 +2,14 @@
   "schema": "kcua-public-release-audit/1",
   "source_tasks_sha256": "9f67489193101b28a9ce0ff4080e76fb27ba742a3eeedd6b6cf9912faa0b33d8",
   "source_task_count": 253,
-  "public_task_count": 241,
-  "public_task_ids_sha256": "8375322705f83f7bb5a44d8e948862815e0df14a81e829317af3e7970cb031f8",
-  "public_tasks_sha256": "bebb61113009f4f72051fa8b30ef49c4ebff830e077ef3ecb37a1463578d5e29",
-  "excluded_terms_risk_count": 12,
+  "public_task_count": 253,
+  "official_task_count": 241,
+  "official_task_ids_sha256": "8375322705f83f7bb5a44d8e948862815e0df14a81e829317af3e7970cb031f8",
+  "public_task_ids_sha256": "5ac19db61d0f21251601517f04d8872f1b93ae9d88d2345b914ad3002569a1a4",
+  "public_tasks_sha256": "fd671dc99ca9397c05a0e42a81489145e6b0b1872d6e0e22ba3dcb9a6f5846d0",
+  "official_excluded_terms_risk_count": 12,
   "excluded_task_ids_sha256": "36a75ebc90f9154515e57ae783b86b2ff16bfe9cce642dda80cb72b7fdcac5f3",
   "pii_pattern_hits": [],
   "manual_review": "all source task sentences reviewed before generation; no actual-person name, contact, account, owner, or company-internal information found",
-  "release_scope": "development tasks only; no evaluation metadata is included"
+  "release_scope": "253 development tasks only; 241 official and 12 public official-measurement exclusions; no evaluation metadata is included"
 }

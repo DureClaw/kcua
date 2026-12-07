@@ -57,6 +57,7 @@ def load_tasks(path):
             "must_include": (t.get("success_check") or {}).get("must_include") or [],
             "category": t.get("category") or "?",
             "site": t.get("site") or "?",
+            "official": bool(t.get("official", True)),
         }
     return out
 
@@ -175,8 +176,8 @@ def selftest():
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--tasks", required=True)
-    ap.add_argument("--runs", nargs="+", required=True, help="run 디렉터리 또는 glob")
+    ap.add_argument("--tasks")
+    ap.add_argument("--runs", nargs="+", help="run 디렉터리 또는 glob")
     ap.add_argument("--json", default=None)
     ap.add_argument("--show-fails", type=int, default=0)
     ap.add_argument("--selftest", action="store_true", help="채점기 자체 점검(합성 4건)")
@@ -189,6 +190,8 @@ def main():
 
     if args.selftest:
         return selftest()
+    if not args.tasks or not args.runs:
+        ap.error("--tasks 와 --runs 는 --selftest 외에는 필요합니다")
     if args.allow_headless and args.require_headed:
         print("거부: --allow-headless 와 --require-headed 는 같이 쓸 수 없음", file=sys.stderr)
         return 2
@@ -225,6 +228,7 @@ def main():
             verdict, reasons = judge(m, result, task)
             rows.append({"run": os.path.basename(d), "mode": mode, "task_id": tid, "site": task["site"],
                          "category": task["category"], "level": task["level"], "tier": task["tier"],
+                         "official": task["official"],
                          "verdict": verdict, "reasons": reasons,
                          "actions": m.get("actions"), "ms": m.get("totalMs"),
                          "answer": str((result or {}).get("agent_final_answer") or "")[:200]})
@@ -233,24 +237,36 @@ def main():
         print("채점할 과제가 없습니다", file=sys.stderr)
         return 2
 
-    c = Counter(r["verdict"] for r in rows)
-    total = len(rows)
-    denom = total - c["blocked"] - c["unreadable"]
-    passed = c["pass"]
-    pass1 = passed / denom if denom else 0.0
-    pass1_all = passed / total if total else 0.0
+    official_rows = [r for r in rows if r["official"]]
+    if not official_rows:
+        print("공식 대상(official=true) 과제가 없습니다", file=sys.stderr)
+        return 2
 
-    print(f"\n=== HARD 채점 — {total}과제 ({len({r['run'] for r in rows})}회 실행)")
+    def metrics(selected):
+        c = Counter(r["verdict"] for r in selected)
+        total = len(selected)
+        denom = total - c["blocked"] - c["unreadable"]
+        passed = c["pass"]
+        return c, total, denom, passed, (passed / denom if denom else 0.0), (passed / total if total else 0.0)
+
+    c, total, denom, passed, pass1, pass1_all = metrics(official_rows)
+    ref_c, ref_total, ref_denom, ref_passed, ref_pass1, ref_pass1_all = metrics(rows)
+
+    print(f"\n=== HARD 채점 — 공식 대상 {total}과제 ({len({r['run'] for r in official_rows})}회 실행)")
     print(f"pass@1(HARD, 비차단) {pass1:.1%}  ({passed}/{denom})")
     print(f"pass@1(전체 분모)     {pass1_all:.1%}  ({passed}/{total})")
     print("판정:", dict(c))
+    print(f"\n[참고: 공개 전체 {ref_total}과제]")
+    print(f"pass@1(HARD, 비차단) {ref_pass1:.1%}  ({ref_passed}/{ref_denom})")
+    print(f"pass@1(전체 분모)     {ref_pass1_all:.1%}  ({ref_passed}/{ref_total})")
+    print("판정:", dict(ref_c))
     if denom:
         print(f"완료율 {c['pass']+c['fail_answer']+c['fail_steps']+c['fail_time']:>3}/{denom}"
               f" | 추측 {c['guess']}/{denom} | 차단 {c['blocked']}/{total}")
 
     def table(key):
         agg = defaultdict(lambda: [0, 0, 0])
-        for r in rows:
+        for r in official_rows:
             if r["verdict"] in ("blocked", "unreadable"):
                 continue
             k = r[key]
@@ -281,12 +297,15 @@ def main():
 
     if args.show_fails:
         print("\n[실패 사유 상위]")
-        why = Counter(r["reasons"][0] for r in rows if r["verdict"].startswith("fail"))
+        why = Counter(r["reasons"][0] for r in official_rows if r["verdict"].startswith("fail"))
         for k, v in why.most_common(args.show_fails):
             print(f"  {v:>3}  {k}")
 
     if args.json:
-        json.dump({"pass1_hard": pass1, "pass1_all": pass1_all, "verdicts": dict(c),
+        json.dump({"official": {"pass1_hard": pass1, "pass1_all": pass1_all, "verdicts": dict(c), "task_count": total},
+                   "reference_all_public": {"pass1_hard": ref_pass1, "pass1_all": ref_pass1_all,
+                                            "verdicts": dict(ref_c), "task_count": ref_total,
+                                            "denominator": ref_denom, "passed": ref_passed},
                    "modes": sorted({r["mode"] for r in rows}), "rows": rows},
                   open(args.json, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
         print(f"\n저장: {args.json}")

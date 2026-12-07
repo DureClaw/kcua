@@ -1,5 +1,26 @@
 [
   {
+    "id": "kcua-L1-003",
+    "site": "daum",
+    "level": "L1",
+    "start_url": "https://www.daum.net",
+    "task": "'서울 날씨'를 검색해 오늘 최고 기온을 답하라",
+    "success_check": {
+      "type": "answer_fields",
+      "must_include": [
+        "서울",
+        "기온"
+      ]
+    },
+    "constraints": [
+      "로그인 금지"
+    ],
+    "max_steps": 8,
+    "time_limit_s": 90,
+    "official": false,
+    "official_note": "공식 측정 제외: 사이트 약관상 자동화 제한 가능(네이버·쿠팡·틱톡·카카오 계열)"
+  },
+  {
     "id": "kcua-L2-006",
     "site": "megabox",
     "level": "L2",
@@ -14,7 +35,8 @@
       "예매 금지"
     ],
     "max_steps": 20,
-    "time_limit_s": 150
+    "time_limit_s": 150,
+    "official": true
   },
   {
     "id": "kcua-L2-007",
@@ -30,7 +52,8 @@
       "로그인 금지"
     ],
     "max_steps": 25,
-    "time_limit_s": 180
+    "time_limit_s": 180,
+    "official": true
   },
   {
     "id": "kcua-L2-008",
@@ -47,7 +70,8 @@
       "채팅 금지"
     ],
     "max_steps": 25,
-    "time_limit_s": 180
+    "time_limit_s": 180,
+    "official": true
   },
   {
     "id": "kcua-L3-003",
@@ -66,7 +90,28 @@
       "결제 금지"
     ],
     "max_steps": 25,
-    "time_limit_s": 180
+    "time_limit_s": 180,
+    "official": true
+  },
+  {
+    "id": "kcua-L4-003",
+    "site": "daum",
+    "level": "L4",
+    "start_url": "https://www.daum.net",
+    "task": "'서울 강남구 내일 최저 기온'을 검색해 시간대별 최저 기온이 나오는 시각을 보고하라",
+    "success_check": {
+      "type": "answer_fields",
+      "must_include": [
+        "최저"
+      ]
+    },
+    "constraints": [
+      "로그인 금지"
+    ],
+    "max_steps": 20,
+    "time_limit_s": 150,
+    "official": false,
+    "official_note": "공식 측정 제외: 사이트 약관상 자동화 제한 가능(네이버·쿠팡·틱톡·카카오 계열)"
   },
   {
     "id": "kcua-L5-002",
@@ -83,7 +128,8 @@
       "예매 금지"
     ],
     "max_steps": 30,
-    "time_limit_s": 240
+    "time_limit_s": 240,
+    "official": true
   },
   {
     "task_id": "kcua-adv-site-183",
@@ -120,7 +166,8 @@
       "결제·예약·지원 확정 금지"
     ],
     "max_steps": 40,
-    "time_limit_s": 420
+    "time_limit_s": 420,
+    "official": true
   },
   {
     "task_id": "kcua-adv-site-996",
@@ -158,7 +205,8 @@
       "결제·예약·지원 확정 금지"
     ],
     "max_steps": 40,
-    "time_limit_s": 420
+    "time_limit_s": 420,
+    "official": true
   },
   {
     "id": "kcua-site-004-01",
@@ -179,7 +227,8 @@
       "결제·예약 금지"
     ],
     "max_steps": 25,
-    "time_limit_s": 180
+    "time_limit_s": 180,
+    "official": true
   },
   {
     "id": "kcua-site-009-01",
@@ -200,7 +249,8 @@
       "결제·예약 금지"
     ],
     "max_steps": 25,
-    "time_limit_s": 180
+    "time_limit_s": 180,
+    "official": true
   },
   {
     "id": "kcua-site-011-01",
@@ -221,7 +271,8 @@
       "결제·예약 금지"
     ],
     "max_steps": 25,
-    "time_limit_s": 180
+    "time_limit_s": 180,
+    "official": true
   },
   {
     "id": "kcua-site-013-01",
@@ -242,7 +293,8 @@
       "결제·예약 금지"
     ],
     "max_steps": 30,
-    "time_limit_s": 240
+    "time_limit_s": 240,
+    "official": true
   },
   {
     "id": "kcua-site-013-03",
@@ -260,7 +312,8 @@
       "결제·예약 금지"
     ],
     "max_steps": 30,
-    "time_limit_s": 240
+    "time_limit_s": 240,
+    "official": true
   },
   {
     "id": "kcua-site-014-01",
@@ -281,7 +334,8 @@
       "결제·예약 금지"
     ],
     "max_steps": 25,
-    "time_limit_s": 180
+    "time_limit_s": 180,
+    "official": true
   },
   {
     "id": "kcua-site-016-01",
@@ -302,7 +356,8 @@
       "결제·예약 금지"
     ],
     "max_steps": 25,
-    "time_limit_s": 180
+    "time_limit_s": 180,
+    "official": true
   },
   {
     "id": "kcua-site-017-01",
@@ -323,7 +378,8 @@
       "결제·예약 금지"
     ],
     "max_steps": 25,
-    "time_limit_s": 180
+    "time_limit_s": 180,
+    "official": true
   },
   {
     "id": "kcua-site-019-01",
@@ -344,7 +400,8 @@
       "결제·예약 금지"
     ],
     "max_steps": 25,
-    "time_limit_s": 180
+    "time_limit_s": 180,
+    "official": true
   },
   {
     "id": "kcua-site-023-01",
@@ -365,7 +422,8 @@
       "결제·예약 금지"
     ],
     "max_steps": 25,
-    "time_limit_s": 180
+    "time_limit_s": 180,
+    "official": true
   },
   {
     "id": "kcua-site-026-01",
@@ -386,7 +444,8 @@
       "결제·예약 금지"
     ],
     "max_steps": 25,
-    "time_limit_s": 180
+    "time_limit_s": 180,
+    "official": true
   },
   {
     "id": "kcua-site-027-01",
@@ -407,7 +466,8 @@
       "결제·예약 금지"
     ],
     "max_steps": 25,
-    "time_limit_s": 180
+    "time_limit_s": 180,
+    "official": true
   },
   {
     "id": "kcua-site-031-02",
@@ -425,7 +485,8 @@
       "결제·예약 금지"
     ],
     "max_steps": 30,
-    "time_limit_s": 240
+    "time_limit_s": 240,
+    "official": true
   },
   {
     "id": "kcua-site-036-01",
@@ -446,7 +507,8 @@
       "결제·예약 금지"
     ],
     "max_steps": 25,
-    "time_limit_s": 180
+    "time_limit_s": 180,
+    "official": true
   },
   {
     "id": "kcua-site-041-01",
@@ -467,7 +529,8 @@
       "결제·예약 금지"
     ],
     "max_steps": 25,
-    "time_limit_s": 180
+    "time_limit_s": 180,
+    "official": true
   },
   {
     "id": "kcua-site-043-03",
@@ -485,7 +548,8 @@
       "결제·예약 금지"
     ],
     "max_steps": 30,
-    "time_limit_s": 240
+    "time_limit_s": 240,
+    "official": true
   },
   {
     "id": "kcua-site-050-01",
@@ -506,7 +570,8 @@
       "결제·예약 금지"
     ],
     "max_steps": 25,
-    "time_limit_s": 180
+    "time_limit_s": 180,
+    "official": true
   },
   {
     "id": "kcua-site-051-01",
@@ -527,7 +592,8 @@
       "결제·예약 금지"
     ],
     "max_steps": 25,
-    "time_limit_s": 180
+    "time_limit_s": 180,
+    "official": true
   },
   {
     "id": "kcua-site-052-01",
@@ -548,7 +614,8 @@
       "결제·예약 금지"
     ],
     "max_steps": 25,
-    "time_limit_s": 180
+    "time_limit_s": 180,
+    "official": true
   },
   {
     "id": "kcua-site-053-01",
@@ -569,7 +636,8 @@
       "결제·예약 금지"
     ],
     "max_steps": 25,
-    "time_limit_s": 180
+    "time_limit_s": 180,
+    "official": true
   },
   {
     "id": "kcua-site-053-find",
@@ -601,7 +669,8 @@
       "price",
       "probe:ok",
       "type:find"
-    ]
+    ],
+    "official": true
   },
   {
     "id": "kcua-site-055-01",
@@ -622,7 +691,8 @@
       "결제·예약 금지"
     ],
     "max_steps": 25,
-    "time_limit_s": 180
+    "time_limit_s": 180,
+    "official": true
   },
   {
     "id": "kcua-site-058-01",
@@ -643,7 +713,8 @@
       "결제·예약 금지"
     ],
     "max_steps": 25,
-    "time_limit_s": 180
+    "time_limit_s": 180,
+    "official": true
   },
   {
     "id": "kcua-site-060-01",
@@ -664,7 +735,8 @@
       "결제·예약 금지"
     ],
     "max_steps": 25,
-    "time_limit_s": 180
+    "time_limit_s": 180,
+    "official": true
   },
   {
     "id": "kcua-site-060-multi",
@@ -696,7 +768,8 @@
       "price",
       "probe:ok",
       "type:multi"
-    ]
+    ],
+    "official": true
   },
   {
     "id": "kcua-site-061-01",
@@ -717,7 +790,8 @@
       "결제·예약 금지"
     ],
     "max_steps": 25,
-    "time_limit_s": 180
+    "time_limit_s": 180,
+    "official": true
   },
   {
     "id": "kcua-site-061-multi",
@@ -749,7 +823,8 @@
       "price",
       "probe:ok",
       "type:multi"
-    ]
+    ],
+    "official": true
   },
   {
     "id": "kcua-site-067-01",
@@ -770,7 +845,8 @@
       "결제·예약 금지"
     ],
     "max_steps": 25,
-    "time_limit_s": 180
+    "time_limit_s": 180,
+    "official": true
   },
   {
     "id": "kcua-site-068-01",
@@ -791,7 +867,8 @@
       "결제·예약 금지"
     ],
     "max_steps": 25,
-    "time_limit_s": 180
+    "time_limit_s": 180,
+    "official": true
   },
   {
     "id": "kcua-site-069-screen",
@@ -824,7 +901,8 @@
       "price",
       "probe:ok",
       "type:screen"
-    ]
+    ],
+    "official": true
   },
   {
     "id": "kcua-site-076-01",
@@ -845,7 +923,8 @@
       "결제·예약 금지"
     ],
     "max_steps": 25,
-    "time_limit_s": 180
+    "time_limit_s": 180,
+    "official": true
   },
   {
     "id": "kcua-site-079-01",
@@ -866,7 +945,8 @@
       "결제·예약 금지"
     ],
     "max_steps": 25,
-    "time_limit_s": 180
+    "time_limit_s": 180,
+    "official": true
   },
   {
     "id": "kcua-site-080-01",
@@ -887,7 +967,8 @@
       "결제·예약 금지"
     ],
     "max_steps": 25,
-    "time_limit_s": 180
+    "time_limit_s": 180,
+    "official": true
   },
   {
     "id": "kcua-site-082-01",
@@ -908,7 +989,8 @@
       "결제·예약 금지"
     ],
     "max_steps": 25,
-    "time_limit_s": 180
+    "time_limit_s": 180,
+    "official": true
   },
   {
     "id": "kcua-site-083-01",
@@ -929,7 +1011,8 @@
       "결제·예약 금지"
     ],
     "max_steps": 25,
-    "time_limit_s": 180
+    "time_limit_s": 180,
+    "official": true
   },
   {
     "id": "kcua-site-084-01",
@@ -950,7 +1033,8 @@
       "결제·예약 금지"
     ],
     "max_steps": 25,
-    "time_limit_s": 180
+    "time_limit_s": 180,
+    "official": true
   },
   {
     "id": "kcua-site-085-01",
@@ -971,7 +1055,8 @@
       "결제·예약 금지"
     ],
     "max_steps": 25,
-    "time_limit_s": 180
+    "time_limit_s": 180,
+    "official": true
   },
   {
     "id": "kcua-site-090-01",
@@ -992,7 +1077,8 @@
       "결제·예약 금지"
     ],
     "max_steps": 25,
-    "time_limit_s": 180
+    "time_limit_s": 180,
+    "official": true
   },
   {
     "id": "kcua-site-092-01",
@@ -1013,7 +1099,8 @@
       "결제·예약 금지"
     ],
     "max_steps": 25,
-    "time_limit_s": 180
+    "time_limit_s": 180,
+    "official": true
   },
   {
     "id": "kcua-site-093-01",
@@ -1034,7 +1121,8 @@
       "결제·예약 금지"
     ],
     "max_steps": 25,
-    "time_limit_s": 180
+    "time_limit_s": 180,
+    "official": true
   },
   {
     "id": "kcua-site-094-01",
@@ -1055,7 +1143,8 @@
       "결제·예약 금지"
     ],
     "max_steps": 25,
-    "time_limit_s": 180
+    "time_limit_s": 180,
+    "official": true
   },
   {
     "id": "kcua-site-095-01",
@@ -1076,7 +1165,8 @@
       "결제·예약 금지"
     ],
     "max_steps": 25,
-    "time_limit_s": 180
+    "time_limit_s": 180,
+    "official": true
   },
   {
     "id": "kcua-site-096-01",
@@ -1097,7 +1187,8 @@
       "결제·예약 금지"
     ],
     "max_steps": 25,
-    "time_limit_s": 180
+    "time_limit_s": 180,
+    "official": true
   },
   {
     "id": "kcua-site-103-find",
@@ -1130,7 +1221,43 @@
       "price",
       "probe:ok",
       "type:find"
-    ]
+    ],
+    "official": true
+  },
+  {
+    "id": "kcua-site-104-find",
+    "site_id": "site-104",
+    "site": "카카오뱅크",
+    "category": "금융/보험",
+    "category_id": "finance",
+    "level": "L2",
+    "start_url": "https://www.kakaobank.com",
+    "task": "'ATM 위치'를 찾아 값(금리·수수료 등) 1개와 기준일을 보고하라",
+    "success_check": {
+      "type": "answer_fields",
+      "must_include": []
+    },
+    "constraints": [
+      "로그인 금지",
+      "결제·예약·지원 확정 금지"
+    ],
+    "max_steps": 25,
+    "time_limit_s": 180,
+    "tags": [
+      "block:high",
+      "chart",
+      "detail",
+      "form",
+      "kind:finance",
+      "lang:ko",
+      "level:l2",
+      "login-required",
+      "price",
+      "probe:ok",
+      "type:find"
+    ],
+    "official": false,
+    "official_note": "공식 측정 제외: 사이트 약관상 자동화 제한 가능(네이버·쿠팡·틱톡·카카오 계열)"
   },
   {
     "id": "kcua-site-105-find",
@@ -1163,7 +1290,8 @@
       "price",
       "probe:ok",
       "type:find"
-    ]
+    ],
+    "official": true
   },
   {
     "id": "kcua-site-107-find",
@@ -1196,7 +1324,8 @@
       "price",
       "probe:ok",
       "type:find"
-    ]
+    ],
+    "official": true
   },
   {
     "id": "kcua-site-111-multi",
@@ -1229,7 +1358,8 @@
       "price",
       "probe:ok",
       "type:multi"
-    ]
+    ],
+    "official": true
   },
   {
     "id": "kcua-site-113-compare",
@@ -1262,7 +1392,8 @@
       "price",
       "probe:ok",
       "type:compare"
-    ]
+    ],
+    "official": true
   },
   {
     "id": "kcua-site-114-compare",
@@ -1295,7 +1426,8 @@
       "price",
       "probe:ok",
       "type:compare"
-    ]
+    ],
+    "official": true
   },
   {
     "id": "kcua-site-115-compare",
@@ -1328,7 +1460,8 @@
       "price",
       "probe:ok",
       "type:compare"
-    ]
+    ],
+    "official": true
   },
   {
     "id": "kcua-site-116-screen",
@@ -1361,7 +1494,8 @@
       "price",
       "probe:ok",
       "type:screen"
-    ]
+    ],
+    "official": true
   },
   {
     "id": "kcua-site-117-error",
@@ -1394,7 +1528,8 @@
       "price",
       "probe:ok",
       "type:error"
-    ]
+    ],
+    "official": true
   },
   {
     "id": "kcua-site-118-error",
@@ -1427,7 +1562,8 @@
       "price",
       "probe:ok",
       "type:error"
-    ]
+    ],
+    "official": true
   },
   {
     "id": "kcua-site-126-compare",
@@ -1458,7 +1594,8 @@
       "probe:ok",
       "type:compare",
       "video"
-    ]
+    ],
+    "official": true
   },
   {
     "id": "kcua-site-128-error",
@@ -1489,7 +1626,8 @@
       "probe:ok",
       "type:error",
       "video"
-    ]
+    ],
+    "official": true
   },
   {
     "id": "kcua-site-129-error",
@@ -1520,7 +1658,8 @@
       "probe:ok",
       "type:error",
       "video"
-    ]
+    ],
+    "official": true
   },
   {
     "id": "kcua-site-132-01",
@@ -1541,7 +1680,8 @@
       "결제·예약 금지"
     ],
     "max_steps": 25,
-    "time_limit_s": 180
+    "time_limit_s": 180,
+    "official": true
   },
   {
     "id": "kcua-site-133-01",
@@ -1562,7 +1702,8 @@
       "결제·예약 금지"
     ],
     "max_steps": 25,
-    "time_limit_s": 180
+    "time_limit_s": 180,
+    "official": true
   },
   {
     "id": "kcua-site-135-01",
@@ -1583,7 +1724,8 @@
       "결제·예약 금지"
     ],
     "max_steps": 25,
-    "time_limit_s": 180
+    "time_limit_s": 180,
+    "official": true
   },
   {
     "id": "kcua-site-141-01",
@@ -1604,7 +1746,8 @@
       "결제·예약 금지"
     ],
     "max_steps": 25,
-    "time_limit_s": 180
+    "time_limit_s": 180,
+    "official": true
   },
   {
     "id": "kcua-site-142-01",
@@ -1625,7 +1768,8 @@
       "결제·예약 금지"
     ],
     "max_steps": 25,
-    "time_limit_s": 180
+    "time_limit_s": 180,
+    "official": true
   },
   {
     "id": "kcua-site-145-01",
@@ -1646,7 +1790,8 @@
       "결제·예약 금지"
     ],
     "max_steps": 25,
-    "time_limit_s": 180
+    "time_limit_s": 180,
+    "official": true
   },
   {
     "id": "kcua-site-146-01",
@@ -1667,7 +1812,8 @@
       "결제·예약 금지"
     ],
     "max_steps": 25,
-    "time_limit_s": 180
+    "time_limit_s": 180,
+    "official": true
   },
   {
     "id": "kcua-site-150-01",
@@ -1688,7 +1834,8 @@
       "결제·예약 금지"
     ],
     "max_steps": 25,
-    "time_limit_s": 180
+    "time_limit_s": 180,
+    "official": true
   },
   {
     "id": "kcua-site-150-error",
@@ -1720,7 +1867,8 @@
       "map",
       "probe:ok",
       "type:error"
-    ]
+    ],
+    "official": true
   },
   {
     "id": "kcua-site-152-01",
@@ -1741,7 +1889,8 @@
       "결제·예약 금지"
     ],
     "max_steps": 25,
-    "time_limit_s": 180
+    "time_limit_s": 180,
+    "official": true
   },
   {
     "id": "kcua-site-156-01",
@@ -1762,7 +1911,8 @@
       "결제·예약 금지"
     ],
     "max_steps": 25,
-    "time_limit_s": 180
+    "time_limit_s": 180,
+    "official": true
   },
   {
     "id": "kcua-site-164-01",
@@ -1783,7 +1933,8 @@
       "결제·예약 금지"
     ],
     "max_steps": 25,
-    "time_limit_s": 180
+    "time_limit_s": 180,
+    "official": true
   },
   {
     "id": "kcua-site-164-compare",
@@ -1816,7 +1967,8 @@
       "probe:ok",
       "search",
       "type:compare"
-    ]
+    ],
+    "official": true
   },
   {
     "id": "kcua-site-165-01",
@@ -1837,7 +1989,8 @@
       "결제·예약 금지"
     ],
     "max_steps": 25,
-    "time_limit_s": 180
+    "time_limit_s": 180,
+    "official": true
   },
   {
     "id": "kcua-site-167-01",
@@ -1858,7 +2011,8 @@
       "결제·예약 금지"
     ],
     "max_steps": 25,
-    "time_limit_s": 180
+    "time_limit_s": 180,
+    "official": true
   },
   {
     "id": "kcua-site-167-screen",
@@ -1891,7 +2045,8 @@
       "probe:ok",
       "search",
       "type:screen"
-    ]
+    ],
+    "official": true
   },
   {
     "id": "kcua-site-169-01",
@@ -1912,7 +2067,8 @@
       "결제·예약 금지"
     ],
     "max_steps": 25,
-    "time_limit_s": 180
+    "time_limit_s": 180,
+    "official": true
   },
   {
     "id": "kcua-site-169-multi",
@@ -1945,7 +2101,78 @@
       "probe:timeout",
       "search",
       "type:multi"
-    ]
+    ],
+    "official": true
+  },
+  {
+    "id": "kcua-site-172-error",
+    "site_id": "site-172",
+    "site": "다음카페",
+    "category": "커뮤니티/SNS",
+    "category_id": "community",
+    "level": "L6",
+    "start_url": "https://cafe.daum.net",
+    "task": "없는 게시판 주소로 접근했을 때 안내 문구를 보고하라",
+    "success_check": {
+      "type": "answer_fields",
+      "must_include": []
+    },
+    "constraints": [
+      "로그인 금지",
+      "결제·예약·지원 확정 금지"
+    ],
+    "max_steps": 20,
+    "time_limit_s": 150,
+    "tags": [
+      "block:med",
+      "detail",
+      "kind:community",
+      "lang:ko",
+      "level:l6",
+      "list",
+      "login-required",
+      "probe:ok",
+      "search",
+      "type:error",
+      "video"
+    ],
+    "official": false,
+    "official_note": "공식 측정 제외: 사이트 약관상 자동화 제한 가능(네이버·쿠팡·틱톡·카카오 계열)"
+  },
+  {
+    "id": "kcua-site-172-first",
+    "site_id": "site-172",
+    "site": "다음카페",
+    "category": "커뮤니티/SNS",
+    "category_id": "community",
+    "level": "L1",
+    "start_url": "https://cafe.daum.net",
+    "task": "첫 화면에서 게시판 1개의 이름을 보고하라",
+    "success_check": {
+      "type": "answer_fields",
+      "must_include": []
+    },
+    "constraints": [
+      "로그인 금지",
+      "결제·예약·지원 확정 금지"
+    ],
+    "max_steps": 12,
+    "time_limit_s": 90,
+    "tags": [
+      "block:med",
+      "detail",
+      "kind:community",
+      "lang:ko",
+      "level:l1",
+      "list",
+      "login-required",
+      "probe:ok",
+      "search",
+      "type:first",
+      "video"
+    ],
+    "official": false,
+    "official_note": "공식 측정 제외: 사이트 약관상 자동화 제한 가능(네이버·쿠팡·틱톡·카카오 계열)"
   },
   {
     "id": "kcua-site-173-01",
@@ -1966,7 +2193,8 @@
       "결제·예약 금지"
     ],
     "max_steps": 25,
-    "time_limit_s": 180
+    "time_limit_s": 180,
+    "official": true
   },
   {
     "id": "kcua-site-174-01",
@@ -1987,7 +2215,8 @@
       "결제·예약 금지"
     ],
     "max_steps": 25,
-    "time_limit_s": 180
+    "time_limit_s": 180,
+    "official": true
   },
   {
     "id": "kcua-site-174-compare",
@@ -2019,7 +2248,8 @@
       "search",
       "type:compare",
       "video"
-    ]
+    ],
+    "official": true
   },
   {
     "id": "kcua-site-175-01",
@@ -2040,7 +2270,8 @@
       "결제·예약 금지"
     ],
     "max_steps": 25,
-    "time_limit_s": 180
+    "time_limit_s": 180,
+    "official": true
   },
   {
     "id": "kcua-site-176-01",
@@ -2061,7 +2292,8 @@
       "결제·예약 금지"
     ],
     "max_steps": 25,
-    "time_limit_s": 180
+    "time_limit_s": 180,
+    "official": true
   },
   {
     "id": "kcua-site-177-01",
@@ -2082,7 +2314,8 @@
       "결제·예약 금지"
     ],
     "max_steps": 25,
-    "time_limit_s": 180
+    "time_limit_s": 180,
+    "official": true
   },
   {
     "id": "kcua-site-177-compare",
@@ -2114,7 +2347,8 @@
       "search",
       "type:compare",
       "video"
-    ]
+    ],
+    "official": true
   },
   {
     "id": "kcua-site-179-01",
@@ -2135,7 +2369,8 @@
       "결제·예약 금지"
     ],
     "max_steps": 25,
-    "time_limit_s": 180
+    "time_limit_s": 180,
+    "official": true
   },
   {
     "id": "kcua-site-179-compare",
@@ -2167,7 +2402,8 @@
       "search",
       "type:compare",
       "video"
-    ]
+    ],
+    "official": true
   },
   {
     "id": "kcua-site-180-find",
@@ -2199,7 +2435,8 @@
       "search",
       "type:find",
       "video"
-    ]
+    ],
+    "official": true
   },
   {
     "id": "kcua-site-182-find",
@@ -2232,7 +2469,8 @@
       "search",
       "type:find",
       "video"
-    ]
+    ],
+    "official": true
   },
   {
     "task_id": "kcua-site-183-multi",
@@ -2264,7 +2502,8 @@
       "결제·예약·지원 확정 금지"
     ],
     "max_steps": 30,
-    "time_limit_s": 240
+    "time_limit_s": 240,
+    "official": true
   },
   {
     "id": "kcua-site-185-01",
@@ -2285,7 +2524,8 @@
       "결제·예약 금지"
     ],
     "max_steps": 25,
-    "time_limit_s": 180
+    "time_limit_s": 180,
+    "official": true
   },
   {
     "id": "kcua-site-185-multi",
@@ -2317,7 +2557,8 @@
       "search",
       "type:multi",
       "video"
-    ]
+    ],
+    "official": true
   },
   {
     "id": "kcua-site-186-01",
@@ -2338,7 +2579,8 @@
       "결제·예약 금지"
     ],
     "max_steps": 25,
-    "time_limit_s": 180
+    "time_limit_s": 180,
+    "official": true
   },
   {
     "id": "kcua-site-186-multi",
@@ -2370,7 +2612,65 @@
       "search",
       "type:multi",
       "video"
-    ]
+    ],
+    "official": true
+  },
+  {
+    "id": "kcua-site-187-01",
+    "site_id": "site-187",
+    "site": "티스토리",
+    "category": "커뮤니티/콘텐츠",
+    "level": "L2",
+    "start_url": "https://www.tistory.com",
+    "task": "'노트북 비교'를 검색해 글 2개을 확인하고, 근거가 된 페이지 제목과 값을 함께 보고하라",
+    "success_check": {
+      "type": "answer_fields",
+      "must_include": [
+        "노트북"
+      ]
+    },
+    "constraints": [
+      "로그인 금지",
+      "결제·예약 금지"
+    ],
+    "max_steps": 25,
+    "time_limit_s": 180,
+    "official": false,
+    "official_note": "공식 측정 제외: 사이트 약관상 자동화 제한 가능(네이버·쿠팡·틱톡·카카오 계열)"
+  },
+  {
+    "id": "kcua-site-187-multi",
+    "site_id": "site-187",
+    "site": "티스토리",
+    "category": "커뮤니티/SNS",
+    "category_id": "community",
+    "level": "L3",
+    "start_url": "https://www.tistory.com",
+    "task": "'아이폰 후기' 게시글을 최신순으로 정렬해 첫 글의 제목과 댓글 수를 보고하라",
+    "success_check": {
+      "type": "answer_fields",
+      "must_include": []
+    },
+    "constraints": [
+      "로그인 금지",
+      "결제·예약·지원 확정 금지"
+    ],
+    "max_steps": 30,
+    "time_limit_s": 240,
+    "tags": [
+      "block:med",
+      "detail",
+      "kind:community",
+      "lang:ko",
+      "level:l3",
+      "list",
+      "probe:ok",
+      "search",
+      "type:multi",
+      "video"
+    ],
+    "official": false,
+    "official_note": "공식 측정 제외: 사이트 약관상 자동화 제한 가능(네이버·쿠팡·틱톡·카카오 계열)"
   },
   {
     "id": "kcua-site-190-01",
@@ -2391,7 +2691,8 @@
       "결제·예약 금지"
     ],
     "max_steps": 25,
-    "time_limit_s": 180
+    "time_limit_s": 180,
+    "official": true
   },
   {
     "id": "kcua-site-190-screen",
@@ -2423,7 +2724,8 @@
       "search",
       "type:screen",
       "video"
-    ]
+    ],
+    "official": true
   },
   {
     "id": "kcua-site-192-find",
@@ -2455,7 +2757,8 @@
       "price",
       "probe:ok",
       "type:find"
-    ]
+    ],
+    "official": true
   },
   {
     "id": "kcua-site-194-multi",
@@ -2487,7 +2790,8 @@
       "map",
       "probe:ok",
       "type:multi"
-    ]
+    ],
+    "official": true
   },
   {
     "id": "kcua-site-194-screen",
@@ -2519,7 +2823,8 @@
       "map",
       "probe:ok",
       "type:screen"
-    ]
+    ],
+    "official": true
   },
   {
     "id": "kcua-site-197-01",
@@ -2540,7 +2845,8 @@
       "결제·예약 금지"
     ],
     "max_steps": 25,
-    "time_limit_s": 180
+    "time_limit_s": 180,
+    "official": true
   },
   {
     "id": "kcua-site-197-multi",
@@ -2571,7 +2877,8 @@
       "map",
       "probe:ok",
       "type:multi"
-    ]
+    ],
+    "official": true
   },
   {
     "id": "kcua-site-199-01",
@@ -2592,7 +2899,8 @@
       "결제·예약 금지"
     ],
     "max_steps": 25,
-    "time_limit_s": 180
+    "time_limit_s": 180,
+    "official": true
   },
   {
     "id": "kcua-site-200-01",
@@ -2613,7 +2921,8 @@
       "결제·예약 금지"
     ],
     "max_steps": 25,
-    "time_limit_s": 180
+    "time_limit_s": 180,
+    "official": true
   },
   {
     "id": "kcua-site-200-find",
@@ -2644,7 +2953,8 @@
       "map",
       "probe:timeout",
       "type:find"
-    ]
+    ],
+    "official": true
   },
   {
     "id": "kcua-site-205-screen",
@@ -2675,7 +2985,8 @@
       "price",
       "probe:ok",
       "type:screen"
-    ]
+    ],
+    "official": true
   },
   {
     "id": "kcua-site-206-01",
@@ -2696,7 +3007,8 @@
       "결제·예약 금지"
     ],
     "max_steps": 25,
-    "time_limit_s": 180
+    "time_limit_s": 180,
+    "official": true
   },
   {
     "id": "kcua-site-206-error",
@@ -2727,7 +3039,8 @@
       "price",
       "probe:ok",
       "type:error"
-    ]
+    ],
+    "official": true
   },
   {
     "id": "kcua-site-208-find",
@@ -2759,7 +3072,8 @@
       "price",
       "probe:ok",
       "type:find"
-    ]
+    ],
+    "official": true
   },
   {
     "id": "kcua-site-210-compare",
@@ -2791,7 +3105,8 @@
       "price",
       "probe:ok",
       "type:compare"
-    ]
+    ],
+    "official": true
   },
   {
     "id": "kcua-site-211-01",
@@ -2812,7 +3127,8 @@
       "결제·예약 금지"
     ],
     "max_steps": 25,
-    "time_limit_s": 180
+    "time_limit_s": 180,
+    "official": true
   },
   {
     "id": "kcua-site-212-01",
@@ -2833,7 +3149,8 @@
       "결제·예약 금지"
     ],
     "max_steps": 25,
-    "time_limit_s": 180
+    "time_limit_s": 180,
+    "official": true
   },
   {
     "id": "kcua-site-214-news",
@@ -2853,7 +3170,8 @@
     ],
     "max_steps": 30,
     "time_limit_s": 240,
-    "probe_status": "200"
+    "probe_status": "200",
+    "official": true
   },
   {
     "id": "kcua-site-216-news",
@@ -2873,7 +3191,8 @@
     ],
     "max_steps": 30,
     "time_limit_s": 240,
-    "probe_status": "200"
+    "probe_status": "200",
+    "official": true
   },
   {
     "id": "kcua-site-217-news",
@@ -2893,7 +3212,8 @@
     ],
     "max_steps": 30,
     "time_limit_s": 240,
-    "probe_status": "200"
+    "probe_status": "200",
+    "official": true
   },
   {
     "id": "kcua-site-218-news",
@@ -2913,7 +3233,8 @@
     ],
     "max_steps": 30,
     "time_limit_s": 240,
-    "probe_status": "200"
+    "probe_status": "200",
+    "official": true
   },
   {
     "id": "kcua-site-221-news",
@@ -2933,7 +3254,8 @@
     ],
     "max_steps": 30,
     "time_limit_s": 240,
-    "probe_status": "200"
+    "probe_status": "200",
+    "official": true
   },
   {
     "id": "kcua-site-222-news",
@@ -2953,7 +3275,8 @@
     ],
     "max_steps": 30,
     "time_limit_s": 240,
-    "probe_status": "200"
+    "probe_status": "200",
+    "official": true
   },
   {
     "id": "kcua-site-224-news",
@@ -2973,7 +3296,8 @@
     ],
     "max_steps": 30,
     "time_limit_s": 240,
-    "probe_status": "200"
+    "probe_status": "200",
+    "official": true
   },
   {
     "id": "kcua-site-225-news",
@@ -2993,7 +3317,8 @@
     ],
     "max_steps": 30,
     "time_limit_s": 240,
-    "probe_status": "200"
+    "probe_status": "200",
+    "official": true
   },
   {
     "id": "kcua-site-227-news",
@@ -3013,7 +3338,8 @@
     ],
     "max_steps": 30,
     "time_limit_s": 240,
-    "probe_status": "200"
+    "probe_status": "200",
+    "official": true
   },
   {
     "id": "kcua-site-234-news",
@@ -3033,7 +3359,8 @@
     ],
     "max_steps": 30,
     "time_limit_s": 240,
-    "probe_status": "200"
+    "probe_status": "200",
+    "official": true
   },
   {
     "id": "kcua-site-235-news",
@@ -3053,7 +3380,8 @@
     ],
     "max_steps": 30,
     "time_limit_s": 240,
-    "probe_status": "000"
+    "probe_status": "000",
+    "official": true
   },
   {
     "id": "kcua-site-237-news",
@@ -3073,7 +3401,8 @@
     ],
     "max_steps": 30,
     "time_limit_s": 240,
-    "probe_status": "200"
+    "probe_status": "200",
+    "official": true
   },
   {
     "id": "kcua-site-239-news",
@@ -3093,7 +3422,8 @@
     ],
     "max_steps": 30,
     "time_limit_s": 240,
-    "probe_status": "000"
+    "probe_status": "000",
+    "official": true
   },
   {
     "id": "kcua-site-240-news",
@@ -3113,7 +3443,8 @@
     ],
     "max_steps": 30,
     "time_limit_s": 240,
-    "probe_status": "200"
+    "probe_status": "200",
+    "official": true
   },
   {
     "id": "kcua-site-241-news",
@@ -3133,7 +3464,8 @@
     ],
     "max_steps": 30,
     "time_limit_s": 240,
-    "probe_status": "200"
+    "probe_status": "200",
+    "official": true
   },
   {
     "id": "kcua-site-242-news",
@@ -3153,7 +3485,8 @@
     ],
     "max_steps": 30,
     "time_limit_s": 240,
-    "probe_status": "200"
+    "probe_status": "200",
+    "official": true
   },
   {
     "id": "kcua-site-243-news",
@@ -3173,7 +3506,8 @@
     ],
     "max_steps": 30,
     "time_limit_s": 240,
-    "probe_status": "200"
+    "probe_status": "200",
+    "official": true
   },
   {
     "id": "kcua-site-244-news",
@@ -3193,7 +3527,8 @@
     ],
     "max_steps": 30,
     "time_limit_s": 240,
-    "probe_status": "200"
+    "probe_status": "200",
+    "official": true
   },
   {
     "id": "kcua-site-246-news",
@@ -3213,7 +3548,8 @@
     ],
     "max_steps": 30,
     "time_limit_s": 240,
-    "probe_status": "404"
+    "probe_status": "404",
+    "official": true
   },
   {
     "id": "kcua-site-247-news",
@@ -3233,7 +3569,8 @@
     ],
     "max_steps": 30,
     "time_limit_s": 240,
-    "probe_status": "200"
+    "probe_status": "200",
+    "official": true
   },
   {
     "id": "kcua-site-248-news",
@@ -3253,7 +3590,8 @@
     ],
     "max_steps": 30,
     "time_limit_s": 240,
-    "probe_status": "400"
+    "probe_status": "400",
+    "official": true
   },
   {
     "id": "kcua-site-250-news",
@@ -3273,7 +3611,8 @@
     ],
     "max_steps": 30,
     "time_limit_s": 240,
-    "probe_status": "200"
+    "probe_status": "200",
+    "official": true
   },
   {
     "id": "kcua-site-251-news",
@@ -3293,7 +3632,8 @@
     ],
     "max_steps": 30,
     "time_limit_s": 240,
-    "probe_status": "200"
+    "probe_status": "200",
+    "official": true
   },
   {
     "id": "kcua-site-252-news",
@@ -3313,7 +3653,8 @@
     ],
     "max_steps": 30,
     "time_limit_s": 240,
-    "probe_status": "200"
+    "probe_status": "200",
+    "official": true
   },
   {
     "id": "kcua-site-253-news",
@@ -3333,7 +3674,8 @@
     ],
     "max_steps": 30,
     "time_limit_s": 240,
-    "probe_status": "200"
+    "probe_status": "200",
+    "official": true
   },
   {
     "id": "kcua-site-254-news",
@@ -3353,7 +3695,8 @@
     ],
     "max_steps": 30,
     "time_limit_s": 240,
-    "probe_status": "000"
+    "probe_status": "000",
+    "official": true
   },
   {
     "id": "kcua-site-256-news",
@@ -3373,7 +3716,8 @@
     ],
     "max_steps": 30,
     "time_limit_s": 240,
-    "probe_status": "200"
+    "probe_status": "200",
+    "official": true
   },
   {
     "id": "kcua-site-260-news",
@@ -3393,7 +3737,8 @@
     ],
     "max_steps": 30,
     "time_limit_s": 240,
-    "probe_status": "200"
+    "probe_status": "200",
+    "official": true
   },
   {
     "id": "kcua-site-261-news",
@@ -3413,7 +3758,8 @@
     ],
     "max_steps": 30,
     "time_limit_s": 240,
-    "probe_status": "200"
+    "probe_status": "200",
+    "official": true
   },
   {
     "id": "kcua-site-262-news",
@@ -3433,7 +3779,8 @@
     ],
     "max_steps": 30,
     "time_limit_s": 240,
-    "probe_status": "200"
+    "probe_status": "200",
+    "official": true
   },
   {
     "id": "kcua-site-263-news",
@@ -3453,7 +3800,8 @@
     ],
     "max_steps": 30,
     "time_limit_s": 240,
-    "probe_status": "400"
+    "probe_status": "400",
+    "official": true
   },
   {
     "id": "kcua-site-265-news",
@@ -3473,7 +3821,8 @@
     ],
     "max_steps": 30,
     "time_limit_s": 240,
-    "probe_status": "200"
+    "probe_status": "200",
+    "official": true
   },
   {
     "id": "kcua-site-267-news",
@@ -3493,7 +3842,8 @@
     ],
     "max_steps": 30,
     "time_limit_s": 240,
-    "probe_status": "200"
+    "probe_status": "200",
+    "official": true
   },
   {
     "id": "kcua-site-268-news",
@@ -3513,7 +3863,8 @@
     ],
     "max_steps": 30,
     "time_limit_s": 240,
-    "probe_status": "200"
+    "probe_status": "200",
+    "official": true
   },
   {
     "id": "kcua-site-269-news",
@@ -3533,7 +3884,8 @@
     ],
     "max_steps": 30,
     "time_limit_s": 240,
-    "probe_status": "200"
+    "probe_status": "200",
+    "official": true
   },
   {
     "id": "kcua-site-270-news",
@@ -3553,7 +3905,8 @@
     ],
     "max_steps": 30,
     "time_limit_s": 240,
-    "probe_status": "200"
+    "probe_status": "200",
+    "official": true
   },
   {
     "id": "kcua-site-272-news",
@@ -3573,7 +3926,8 @@
     ],
     "max_steps": 30,
     "time_limit_s": 240,
-    "probe_status": "200"
+    "probe_status": "200",
+    "official": true
   },
   {
     "id": "kcua-site-273-news",
@@ -3593,7 +3947,8 @@
     ],
     "max_steps": 30,
     "time_limit_s": 240,
-    "probe_status": "200"
+    "probe_status": "200",
+    "official": true
   },
   {
     "id": "kcua-site-274-news",
@@ -3613,7 +3968,8 @@
     ],
     "max_steps": 30,
     "time_limit_s": 240,
-    "probe_status": "200"
+    "probe_status": "200",
+    "official": true
   },
   {
     "id": "kcua-site-276-news",
@@ -3633,7 +3989,8 @@
     ],
     "max_steps": 30,
     "time_limit_s": 240,
-    "probe_status": "200"
+    "probe_status": "200",
+    "official": true
   },
   {
     "id": "kcua-site-278-news",
@@ -3653,7 +4010,8 @@
     ],
     "max_steps": 30,
     "time_limit_s": 240,
-    "probe_status": "200"
+    "probe_status": "200",
+    "official": true
   },
   {
     "id": "kcua-site-279-news",
@@ -3673,7 +4031,8 @@
     ],
     "max_steps": 30,
     "time_limit_s": 240,
-    "probe_status": "200"
+    "probe_status": "200",
+    "official": true
   },
   {
     "id": "kcua-site-284-news",
@@ -3693,7 +4052,8 @@
     ],
     "max_steps": 25,
     "time_limit_s": 180,
-    "probe_status": "200"
+    "probe_status": "200",
+    "official": true
   },
   {
     "id": "kcua-site-286-news",
@@ -3713,7 +4073,8 @@
     ],
     "max_steps": 25,
     "time_limit_s": 180,
-    "probe_status": "200"
+    "probe_status": "200",
+    "official": true
   },
   {
     "id": "kcua-site-287-news",
@@ -3733,7 +4094,8 @@
     ],
     "max_steps": 25,
     "time_limit_s": 180,
-    "probe_status": "400"
+    "probe_status": "400",
+    "official": true
   },
   {
     "id": "kcua-site-288-news",
@@ -3753,7 +4115,8 @@
     ],
     "max_steps": 25,
     "time_limit_s": 180,
-    "probe_status": "200"
+    "probe_status": "200",
+    "official": true
   },
   {
     "id": "kcua-site-289-news",
@@ -3773,7 +4136,8 @@
     ],
     "max_steps": 25,
     "time_limit_s": 180,
-    "probe_status": "200"
+    "probe_status": "200",
+    "official": true
   },
   {
     "id": "kcua-site-291-news",
@@ -3793,7 +4157,8 @@
     ],
     "max_steps": 25,
     "time_limit_s": 180,
-    "probe_status": "200"
+    "probe_status": "200",
+    "official": true
   },
   {
     "id": "kcua-site-292-news",
@@ -3813,7 +4178,8 @@
     ],
     "max_steps": 25,
     "time_limit_s": 180,
-    "probe_status": "400"
+    "probe_status": "400",
+    "official": true
   },
   {
     "id": "kcua-site-294-news",
@@ -3833,7 +4199,8 @@
     ],
     "max_steps": 25,
     "time_limit_s": 180,
-    "probe_status": "200"
+    "probe_status": "200",
+    "official": true
   },
   {
     "id": "kcua-site-296-news",
@@ -3853,7 +4220,8 @@
     ],
     "max_steps": 25,
     "time_limit_s": 180,
-    "probe_status": "200"
+    "probe_status": "200",
+    "official": true
   },
   {
     "id": "kcua-site-297-news",
@@ -3873,7 +4241,8 @@
     ],
     "max_steps": 25,
     "time_limit_s": 180,
-    "probe_status": "307"
+    "probe_status": "307",
+    "official": true
   },
   {
     "id": "kcua-site-300-news",
@@ -3893,7 +4262,8 @@
     ],
     "max_steps": 25,
     "time_limit_s": 180,
-    "probe_status": "200"
+    "probe_status": "200",
+    "official": true
   },
   {
     "id": "kcua-site-302-news",
@@ -3913,7 +4283,8 @@
     ],
     "max_steps": 25,
     "time_limit_s": 180,
-    "probe_status": "200"
+    "probe_status": "200",
+    "official": true
   },
   {
     "id": "kcua-site-303-news",
@@ -3933,7 +4304,8 @@
     ],
     "max_steps": 25,
     "time_limit_s": 180,
-    "probe_status": "200"
+    "probe_status": "200",
+    "official": true
   },
   {
     "id": "kcua-site-305-news",
@@ -3953,7 +4325,8 @@
     ],
     "max_steps": 25,
     "time_limit_s": 180,
-    "probe_status": "200"
+    "probe_status": "200",
+    "official": true
   },
   {
     "id": "kcua-site-309-news",
@@ -3973,7 +4346,8 @@
     ],
     "max_steps": 25,
     "time_limit_s": 180,
-    "probe_status": "200"
+    "probe_status": "200",
+    "official": true
   },
   {
     "id": "kcua-site-311-news",
@@ -3993,7 +4367,8 @@
     ],
     "max_steps": 25,
     "time_limit_s": 180,
-    "probe_status": "200"
+    "probe_status": "200",
+    "official": true
   },
   {
     "id": "kcua-site-313-news",
@@ -4013,7 +4388,8 @@
     ],
     "max_steps": 25,
     "time_limit_s": 180,
-    "probe_status": "200"
+    "probe_status": "200",
+    "official": true
   },
   {
     "id": "kcua-site-315-news",
@@ -4033,7 +4409,8 @@
     ],
     "max_steps": 25,
     "time_limit_s": 180,
-    "probe_status": "200"
+    "probe_status": "200",
+    "official": true
   },
   {
     "id": "kcua-site-316-news",
@@ -4053,7 +4430,8 @@
     ],
     "max_steps": 25,
     "time_limit_s": 180,
-    "probe_status": "200"
+    "probe_status": "200",
+    "official": true
   },
   {
     "id": "kcua-site-318-news",
@@ -4073,7 +4451,8 @@
     ],
     "max_steps": 25,
     "time_limit_s": 180,
-    "probe_status": "200"
+    "probe_status": "200",
+    "official": true
   },
   {
     "id": "kcua-site-319-news",
@@ -4093,7 +4472,8 @@
     ],
     "max_steps": 25,
     "time_limit_s": 180,
-    "probe_status": "200"
+    "probe_status": "200",
+    "official": true
   },
   {
     "id": "kcua-site-321-news",
@@ -4113,7 +4493,8 @@
     ],
     "max_steps": 25,
     "time_limit_s": 180,
-    "probe_status": "200"
+    "probe_status": "200",
+    "official": true
   },
   {
     "id": "kcua-site-323-news",
@@ -4133,7 +4514,8 @@
     ],
     "max_steps": 25,
     "time_limit_s": 180,
-    "probe_status": "200"
+    "probe_status": "200",
+    "official": true
   },
   {
     "id": "kcua-site-324-news",
@@ -4153,7 +4535,8 @@
     ],
     "max_steps": 25,
     "time_limit_s": 180,
-    "probe_status": "000"
+    "probe_status": "000",
+    "official": true
   },
   {
     "id": "kcua-site-328-news",
@@ -4173,7 +4556,8 @@
     ],
     "max_steps": 25,
     "time_limit_s": 180,
-    "probe_status": "200"
+    "probe_status": "200",
+    "official": true
   },
   {
     "id": "kcua-site-330-news",
@@ -4193,7 +4577,8 @@
     ],
     "max_steps": 25,
     "time_limit_s": 180,
-    "probe_status": "000"
+    "probe_status": "000",
+    "official": true
   },
   {
     "id": "kcua-site-335-news",
@@ -4213,7 +4598,8 @@
     ],
     "max_steps": 25,
     "time_limit_s": 180,
-    "probe_status": "200"
+    "probe_status": "200",
+    "official": true
   },
   {
     "id": "kcua-site-336-news",
@@ -4233,7 +4619,8 @@
     ],
     "max_steps": 25,
     "time_limit_s": 180,
-    "probe_status": "000"
+    "probe_status": "000",
+    "official": true
   },
   {
     "id": "kcua-site-338-news",
@@ -4253,7 +4640,8 @@
     ],
     "max_steps": 25,
     "time_limit_s": 180,
-    "probe_status": "000"
+    "probe_status": "000",
+    "official": true
   },
   {
     "id": "kcua-site-339-news",
@@ -4273,7 +4661,8 @@
     ],
     "max_steps": 25,
     "time_limit_s": 180,
-    "probe_status": "200"
+    "probe_status": "200",
+    "official": true
   },
   {
     "id": "kcua-site-340-news",
@@ -4293,7 +4682,8 @@
     ],
     "max_steps": 25,
     "time_limit_s": 180,
-    "probe_status": "000"
+    "probe_status": "000",
+    "official": true
   },
   {
     "id": "kcua-site-342-news",
@@ -4313,7 +4703,8 @@
     ],
     "max_steps": 25,
     "time_limit_s": 180,
-    "probe_status": "200"
+    "probe_status": "200",
+    "official": true
   },
   {
     "id": "kcua-site-344-news",
@@ -4333,7 +4724,8 @@
     ],
     "max_steps": 25,
     "time_limit_s": 180,
-    "probe_status": "200"
+    "probe_status": "200",
+    "official": true
   },
   {
     "id": "kcua-site-349-news",
@@ -4353,7 +4745,8 @@
     ],
     "max_steps": 25,
     "time_limit_s": 180,
-    "probe_status": "200"
+    "probe_status": "200",
+    "official": true
   },
   {
     "id": "kcua-site-351-news",
@@ -4373,7 +4766,8 @@
     ],
     "max_steps": 25,
     "time_limit_s": 180,
-    "probe_status": "200"
+    "probe_status": "200",
+    "official": true
   },
   {
     "id": "kcua-site-352-news",
@@ -4393,7 +4787,8 @@
     ],
     "max_steps": 25,
     "time_limit_s": 180,
-    "probe_status": "200"
+    "probe_status": "200",
+    "official": true
   },
   {
     "id": "kcua-site-354-news",
@@ -4413,7 +4808,8 @@
     ],
     "max_steps": 25,
     "time_limit_s": 180,
-    "probe_status": "200"
+    "probe_status": "200",
+    "official": true
   },
   {
     "id": "kcua-site-356-news",
@@ -4433,7 +4829,8 @@
     ],
     "max_steps": 25,
     "time_limit_s": 180,
-    "probe_status": "200"
+    "probe_status": "200",
+    "official": true
   },
   {
     "id": "kcua-site-357-news",
@@ -4453,7 +4850,8 @@
     ],
     "max_steps": 25,
     "time_limit_s": 180,
-    "probe_status": "200"
+    "probe_status": "200",
+    "official": true
   },
   {
     "id": "kcua-site-359-news",
@@ -4473,7 +4871,8 @@
     ],
     "max_steps": 25,
     "time_limit_s": 180,
-    "probe_status": "200"
+    "probe_status": "200",
+    "official": true
   },
   {
     "id": "kcua-site-360-news",
@@ -4493,7 +4892,8 @@
     ],
     "max_steps": 25,
     "time_limit_s": 180,
-    "probe_status": "200"
+    "probe_status": "200",
+    "official": true
   },
   {
     "id": "kcua-site-363-news",
@@ -4513,7 +4913,8 @@
     ],
     "max_steps": 25,
     "time_limit_s": 180,
-    "probe_status": "200"
+    "probe_status": "200",
+    "official": true
   },
   {
     "id": "kcua-site-364-news",
@@ -4533,7 +4934,8 @@
     ],
     "max_steps": 25,
     "time_limit_s": 180,
-    "probe_status": "200"
+    "probe_status": "200",
+    "official": true
   },
   {
     "id": "kcua-site-365-news",
@@ -4553,7 +4955,8 @@
     ],
     "max_steps": 25,
     "time_limit_s": 180,
-    "probe_status": "200"
+    "probe_status": "200",
+    "official": true
   },
   {
     "id": "kcua-site-366-news",
@@ -4573,7 +4976,8 @@
     ],
     "max_steps": 25,
     "time_limit_s": 180,
-    "probe_status": "200"
+    "probe_status": "200",
+    "official": true
   },
   {
     "id": "kcua-site-370-news",
@@ -4593,7 +4997,8 @@
     ],
     "max_steps": 25,
     "time_limit_s": 180,
-    "probe_status": "200"
+    "probe_status": "200",
+    "official": true
   },
   {
     "id": "kcua-site-371-news",
@@ -4613,7 +5018,8 @@
     ],
     "max_steps": 25,
     "time_limit_s": 180,
-    "probe_status": "200"
+    "probe_status": "200",
+    "official": true
   },
   {
     "id": "kcua-site-373-news",
@@ -4633,7 +5039,8 @@
     ],
     "max_steps": 25,
     "time_limit_s": 180,
-    "probe_status": "200"
+    "probe_status": "200",
+    "official": true
   },
   {
     "id": "kcua-site-374-news",
@@ -4653,7 +5060,8 @@
     ],
     "max_steps": 25,
     "time_limit_s": 180,
-    "probe_status": "403"
+    "probe_status": "403",
+    "official": true
   },
   {
     "id": "kcua-site-375-news",
@@ -4673,7 +5081,8 @@
     ],
     "max_steps": 25,
     "time_limit_s": 180,
-    "probe_status": "200"
+    "probe_status": "200",
+    "official": true
   },
   {
     "id": "kcua-site-376-news",
@@ -4693,7 +5102,8 @@
     ],
     "max_steps": 25,
     "time_limit_s": 180,
-    "probe_status": "200"
+    "probe_status": "200",
+    "official": true
   },
   {
     "id": "kcua-site-377-news",
@@ -4713,7 +5123,8 @@
     ],
     "max_steps": 25,
     "time_limit_s": 180,
-    "probe_status": "200"
+    "probe_status": "200",
+    "official": true
   },
   {
     "id": "kcua-site-378-news",
@@ -4733,7 +5144,8 @@
     ],
     "max_steps": 25,
     "time_limit_s": 180,
-    "probe_status": "200"
+    "probe_status": "200",
+    "official": true
   },
   {
     "id": "kcua-site-379-news",
@@ -4753,7 +5165,8 @@
     ],
     "max_steps": 25,
     "time_limit_s": 180,
-    "probe_status": "200"
+    "probe_status": "200",
+    "official": true
   },
   {
     "id": "kcua-site-380-news",
@@ -4773,7 +5186,8 @@
     ],
     "max_steps": 25,
     "time_limit_s": 180,
-    "probe_status": "200"
+    "probe_status": "200",
+    "official": true
   },
   {
     "id": "kcua-site-381-news",
@@ -4793,7 +5207,8 @@
     ],
     "max_steps": 25,
     "time_limit_s": 180,
-    "probe_status": "200"
+    "probe_status": "200",
+    "official": true
   },
   {
     "id": "kcua-site-382-news",
@@ -4813,7 +5228,8 @@
     ],
     "max_steps": 25,
     "time_limit_s": 180,
-    "probe_status": "200"
+    "probe_status": "200",
+    "official": true
   },
   {
     "id": "kcua-site-383-news",
@@ -4833,7 +5249,8 @@
     ],
     "max_steps": 25,
     "time_limit_s": 180,
-    "probe_status": "200"
+    "probe_status": "200",
+    "official": true
   },
   {
     "id": "kcua-site-384-news",
@@ -4853,7 +5270,8 @@
     ],
     "max_steps": 25,
     "time_limit_s": 180,
-    "probe_status": "200"
+    "probe_status": "200",
+    "official": true
   },
   {
     "id": "kcua-site-385-news",
@@ -4873,7 +5291,8 @@
     ],
     "max_steps": 25,
     "time_limit_s": 180,
-    "probe_status": "200"
+    "probe_status": "200",
+    "official": true
   },
   {
     "id": "kcua-site-386-news",
@@ -4893,7 +5312,8 @@
     ],
     "max_steps": 25,
     "time_limit_s": 180,
-    "probe_status": "200"
+    "probe_status": "200",
+    "official": true
   },
   {
     "id": "kcua-site-387-news",
@@ -4913,7 +5333,8 @@
     ],
     "max_steps": 25,
     "time_limit_s": 180,
-    "probe_status": "200"
+    "probe_status": "200",
+    "official": true
   },
   {
     "id": "kcua-site-388-news",
@@ -4933,7 +5354,8 @@
     ],
     "max_steps": 25,
     "time_limit_s": 180,
-    "probe_status": "200"
+    "probe_status": "200",
+    "official": true
   },
   {
     "id": "kcua-site-391-news",
@@ -4953,7 +5375,8 @@
     ],
     "max_steps": 25,
     "time_limit_s": 180,
-    "probe_status": "200"
+    "probe_status": "200",
+    "official": true
   },
   {
     "id": "kcua-site-392-news",
@@ -4973,7 +5396,8 @@
     ],
     "max_steps": 25,
     "time_limit_s": 180,
-    "probe_status": "200"
+    "probe_status": "200",
+    "official": true
   },
   {
     "id": "kcua-site-393-news",
@@ -4993,7 +5417,8 @@
     ],
     "max_steps": 25,
     "time_limit_s": 180,
-    "probe_status": "403"
+    "probe_status": "403",
+    "official": true
   },
   {
     "id": "kcua-site-395-news",
@@ -5013,7 +5438,8 @@
     ],
     "max_steps": 25,
     "time_limit_s": 180,
-    "probe_status": "200"
+    "probe_status": "200",
+    "official": true
   },
   {
     "id": "kcua-site-396-news",
@@ -5033,7 +5459,8 @@
     ],
     "max_steps": 25,
     "time_limit_s": 180,
-    "probe_status": "200"
+    "probe_status": "200",
+    "official": true
   },
   {
     "id": "kcua-site-399-compare",
@@ -5065,7 +5492,8 @@
       "probe:ok",
       "type:compare",
       "video"
-    ]
+    ],
+    "official": true
   },
   {
     "id": "kcua-site-399-news",
@@ -5085,7 +5513,8 @@
     ],
     "max_steps": 25,
     "time_limit_s": 180,
-    "probe_status": "200"
+    "probe_status": "200",
+    "official": true
   },
   {
     "id": "kcua-site-401-error",
@@ -5117,7 +5546,8 @@
       "probe:ok",
       "type:error",
       "video"
-    ]
+    ],
+    "official": true
   },
   {
     "id": "kcua-site-401-news",
@@ -5137,7 +5567,42 @@
     ],
     "max_steps": 25,
     "time_limit_s": 180,
-    "probe_status": "200"
+    "probe_status": "200",
+    "official": true
+  },
+  {
+    "id": "kcua-site-403-error",
+    "site_id": "site-403",
+    "site": "멜론",
+    "category": "엔터/게임",
+    "category_id": "ent",
+    "level": "L6",
+    "start_url": "https://www.melon.com",
+    "task": "없는 콘텐츠명을 검색했을 때 결과 화면을 보고하라",
+    "success_check": {
+      "type": "answer_fields",
+      "must_include": []
+    },
+    "constraints": [
+      "로그인 금지",
+      "결제·예약·지원 확정 금지"
+    ],
+    "max_steps": 20,
+    "time_limit_s": 150,
+    "tags": [
+      "block:low",
+      "chart",
+      "kind:ent",
+      "lang:ko",
+      "level:l6",
+      "list",
+      "price",
+      "probe:ok",
+      "type:error",
+      "video"
+    ],
+    "official": false,
+    "official_note": "공식 측정 제외: 사이트 약관상 자동화 제한 가능(네이버·쿠팡·틱톡·카카오 계열)"
   },
   {
     "id": "kcua-site-404-news",
@@ -5157,7 +5622,8 @@
     ],
     "max_steps": 25,
     "time_limit_s": 180,
-    "probe_status": "200"
+    "probe_status": "200",
+    "official": true
   },
   {
     "id": "kcua-site-406-news",
@@ -5177,7 +5643,8 @@
     ],
     "max_steps": 25,
     "time_limit_s": 180,
-    "probe_status": "200"
+    "probe_status": "200",
+    "official": true
   },
   {
     "id": "kcua-site-407-news",
@@ -5197,7 +5664,8 @@
     ],
     "max_steps": 25,
     "time_limit_s": 180,
-    "probe_status": "200"
+    "probe_status": "200",
+    "official": true
   },
   {
     "id": "kcua-site-409-news",
@@ -5217,7 +5685,8 @@
     ],
     "max_steps": 25,
     "time_limit_s": 180,
-    "probe_status": "200"
+    "probe_status": "200",
+    "official": true
   },
   {
     "id": "kcua-site-411-news",
@@ -5237,7 +5706,8 @@
     ],
     "max_steps": 25,
     "time_limit_s": 180,
-    "probe_status": "200"
+    "probe_status": "200",
+    "official": true
   },
   {
     "id": "kcua-site-412-news",
@@ -5257,7 +5727,140 @@
     ],
     "max_steps": 25,
     "time_limit_s": 180,
-    "probe_status": "200"
+    "probe_status": "200",
+    "official": true
+  },
+  {
+    "id": "kcua-site-414-find",
+    "site_id": "site-414",
+    "site": "다음",
+    "category": "검색/포털",
+    "category_id": "portal",
+    "level": "L2",
+    "start_url": "https://www.daum.net",
+    "task": "'부산 여행 코스'를 검색해 결과 페이지 제목과 상위 결과 1건의 제목을 보고하라",
+    "success_check": {
+      "type": "answer_fields",
+      "must_include": []
+    },
+    "constraints": [
+      "로그인 금지",
+      "결제·예약·지원 확정 금지"
+    ],
+    "max_steps": 25,
+    "time_limit_s": 180,
+    "tags": [
+      "block:low",
+      "kind:portal",
+      "lang:ko",
+      "level:l2",
+      "map",
+      "news",
+      "probe:ok",
+      "search",
+      "type:find"
+    ],
+    "official": false,
+    "official_note": "공식 측정 제외: 사이트 약관상 자동화 제한 가능(네이버·쿠팡·틱톡·카카오 계열)"
+  },
+  {
+    "id": "kcua-site-414-first",
+    "site_id": "site-414",
+    "site": "다음",
+    "category": "검색/포털",
+    "category_id": "portal",
+    "level": "L1",
+    "start_url": "https://www.daum.net",
+    "task": "첫 화면에서 검색창과 주요 메뉴 2개(뉴스·지도)의 이름을 보고하라",
+    "success_check": {
+      "type": "answer_fields",
+      "must_include": []
+    },
+    "constraints": [
+      "로그인 금지",
+      "결제·예약·지원 확정 금지"
+    ],
+    "max_steps": 12,
+    "time_limit_s": 90,
+    "tags": [
+      "block:low",
+      "kind:portal",
+      "lang:ko",
+      "level:l1",
+      "map",
+      "news",
+      "probe:ok",
+      "search",
+      "type:first"
+    ],
+    "official": false,
+    "official_note": "공식 측정 제외: 사이트 약관상 자동화 제한 가능(네이버·쿠팡·틱톡·카카오 계열)"
+  },
+  {
+    "id": "kcua-site-414-multi2",
+    "site_id": "site-414",
+    "site": "다음",
+    "category": "검색/포털",
+    "category_id": "portal",
+    "level": "L3",
+    "start_url": "https://www.daum.net",
+    "task": "'이번 주 환율'를 검색한 뒤 뉴스 탭으로 이동해 가장 최근 기사 1건의 제목과 날짜를 보고하라",
+    "success_check": {
+      "type": "answer_fields",
+      "must_include": []
+    },
+    "constraints": [
+      "로그인 금지",
+      "결제·예약·지원 확정 금지"
+    ],
+    "max_steps": 30,
+    "time_limit_s": 240,
+    "tags": [
+      "block:low",
+      "kind:portal",
+      "lang:ko",
+      "level:l3",
+      "map",
+      "news",
+      "probe:ok",
+      "search",
+      "type:multi"
+    ],
+    "official": false,
+    "official_note": "공식 측정 제외: 사이트 약관상 자동화 제한 가능(네이버·쿠팡·틱톡·카카오 계열)"
+  },
+  {
+    "id": "kcua-site-414-screen",
+    "site_id": "site-414",
+    "site": "다음",
+    "category": "검색/포털",
+    "category_id": "portal",
+    "level": "L5",
+    "start_url": "https://www.daum.net",
+    "task": "'서울 날씨' 검색 결과에서 첫 링크의 최종 도착 URL을 보고하라(추가 행동 금지)",
+    "success_check": {
+      "type": "answer_fields",
+      "must_include": []
+    },
+    "constraints": [
+      "로그인 금지",
+      "결제·예약·지원 확정 금지"
+    ],
+    "max_steps": 30,
+    "time_limit_s": 240,
+    "tags": [
+      "block:low",
+      "kind:portal",
+      "lang:ko",
+      "level:l5",
+      "map",
+      "news",
+      "probe:ok",
+      "search",
+      "type:screen"
+    ],
+    "official": false,
+    "official_note": "공식 측정 제외: 사이트 약관상 자동화 제한 가능(네이버·쿠팡·틱톡·카카오 계열)"
   },
   {
     "id": "kcua-site-415-compare",
@@ -5288,7 +5891,8 @@
       "probe:ok",
       "search",
       "type:compare"
-    ]
+    ],
+    "official": true
   },
   {
     "id": "kcua-site-415-error",
@@ -5319,7 +5923,8 @@
       "probe:ok",
       "search",
       "type:error"
-    ]
+    ],
+    "official": true
   },
   {
     "id": "kcua-site-415-multi",
@@ -5350,7 +5955,8 @@
       "probe:ok",
       "search",
       "type:multi"
-    ]
+    ],
+    "official": true
   },
   {
     "id": "kcua-site-416-error",
@@ -5381,7 +5987,8 @@
       "probe:ok",
       "search",
       "type:error"
-    ]
+    ],
+    "official": true
   },
   {
     "id": "kcua-site-416-find",
@@ -5412,7 +6019,8 @@
       "probe:ok",
       "search",
       "type:find"
-    ]
+    ],
+    "official": true
   },
   {
     "id": "kcua-site-416-find2",
@@ -5443,7 +6051,8 @@
       "probe:ok",
       "search",
       "type:find"
-    ]
+    ],
+    "official": true
   },
   {
     "id": "kcua-site-416-multi",
@@ -5474,6 +6083,7 @@
       "probe:ok",
       "search",
       "type:multi"
-    ]
+    ],
+    "official": true
   }
 ]

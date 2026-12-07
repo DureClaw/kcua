@@ -26,7 +26,7 @@ Hugging Face dataset: <https://huggingface.co/datasets/DureClaw/kcua>
 
 K-CUA measures browser agents on Korean websites with read-only information tasks. A task starts at a live public website and asks the agent to find, compare, or report information. Login, purchases, reservations, applications, CAPTCHA bypass, and browser fingerprint evasion are prohibited.
 
-This release contains 241 development tasks (`tasks/kcua-dev-public.json`). It starts from a 253-task site-checked development candidate and removes 12 tasks in the Naver, Coupang, TikTok, and Kakao-related site families selected by the owner. It contains no evaluation metadata, screenshots, raw traces, browser profiles, cookies, credentials, task answers, or benchmark results. Live websites change; a run must timestamp its execution and must not treat a failed site as a model failure without reporting access conditions.
+This release contains all 253 development tasks (`tasks/kcua-dev-public.json`). Of these, 241 are `official: true` and define the official score; 12 Naver, Coupang, TikTok, and Kakao-related tasks are public but `official: false` because site terms may restrict automation. The scorer reports the 241-task official score first and the full 253-task result separately as a reference; anyone running the 12 non-official tasks must independently check the relevant site terms and permissions. It contains no evaluation metadata, screenshots, raw traces, browser profiles, cookies, credentials, task answers, or benchmark results. Live websites change; a run must timestamp its execution and must not treat a failed site as a model failure without reporting access conditions.
 
 ## What is scored
 
@@ -69,17 +69,17 @@ Use the following citation:
 
 K-CUA는 한국 사이트에서 브라우저 에이전트가 읽기 전용 정보 찾기·비교·보고 과제를 얼마나 제대로 하는지 잽니다. 로그인, 결제, 예약, 지원 확정, CAPTCHA 우회, 브라우저 지문 위장은 금지합니다.
 
-공개본에는 개발 과제 241건이 있습니다. 사이트 확인을 통과한 253건에서 네이버·쿠팡·틱톡·카카오 계열 12건을 뺐습니다. 봉인·평가 세트는 비공개 채점 전용이며, 그 목록·정답·스크린샷·원시 실행 기록·브라우저 프로필·쿠키·자격 정보는 넣지 않았습니다.
+공개본에는 개발 과제 253건이 있습니다. 이 중 241건은 `official: true`인 공식 점수 대상이고, 네이버·쿠팡·틱톡·카카오 계열 12건은 공개하지만 사이트 약관상 자동화 제한 가능성이 있어 `official: false`로 공식 측정에서 뺍니다. 채점기는 241건 공식 점수를 먼저, 253건 전체 점수를 참고로 따로 냅니다. 봉인·평가 세트는 비공개 채점 전용이며, 그 목록·정답·스크린샷·원시 실행 기록·브라우저 프로필·쿠키·자격 정보는 넣지 않았습니다.
 
 ## 포함물
 
-- `tasks/kcua-dev-public.json`: 공개 개발 과제 241건
+- `tasks/kcua-dev-public.json`: 공개 개발 과제 253건(공식 241, 공식 측정 제외 12)
 - `tasks/DATASET-AUDIT.json`: 개인정보 검사·공개 데이터 해시·공개 범위
-- `tasks/EXCLUDED-SITES.md`: 약관 주의 계열로 제외한 12건
+- `tasks/EXCLUDED-SITES.md`: 공개본에는 포함하되 공식 측정에서 제외한 12건과 주의
 - `scoring/score.py`: HARD 채점기
 - `scripts/run-example.sh`: 실행 명령 템플릿
 
-봉인 점수 제출은 `SUBMISSION.md`를 따릅니다. Hugging Face 데이터셋: <https://huggingface.co/datasets/DureClaw/kcua> (뷰어용 `tasks/kcua-dev-public.jsonl`은 같은 241건을 필드만 맞춘 사본이며, 원본은 `tasks/kcua-dev-public.json`).
+봉인 점수 제출은 `SUBMISSION.md`를 따릅니다. Hugging Face 데이터셋: <https://huggingface.co/datasets/DureClaw/kcua> (뷰어용 `tasks/kcua-dev-public.jsonl`은 같은 253건을 필드만 맞춘 사본이며 `official` 열을 포함합니다. 원본은 `tasks/kcua-dev-public.json`입니다.)
 
 ## 인용·재현 주의
 
