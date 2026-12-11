@@ -1,8 +1,8 @@
 # 공식 측정 제외 과제(공개본에는 포함) / Official-measurement exclusions
 
-These 12 development tasks are included in the public dataset but excluded from the official score because their Naver, Coupang, TikTok, or Kakao-related sites may restrict automated access under their terms. Anyone who runs them must independently check the applicable site terms and permissions before automation.
+Rule: exclude Naver, Coupang, TikTok, and Kakao-related sites. All 12 exclusions in this public release are Kakao-related (Daum, Daum Cafe, Tistory, Melon, and KakaoBank).
 
-이 12개 개발 과제는 공개본에는 포함하지만 네이버·쿠팡·틱톡·카카오 계열 사이트 약관상 자동화가 제한될 수 있어 공식 점수에서는 제외합니다. 이 과제를 실행하려는 사람은 자동화 전 해당 사이트의 약관과 허가 여부를 스스로 확인해야 합니다.
+규칙은 네이버·쿠팡·틱톡·카카오 계열 제외. 이 공개본의 제외 12건은 모두 카카오 계열(다음, 다음카페, 티스토리, 멜론, 카카오뱅크)입니다.
 
 | ID | Site | URL | Reason |
 | --- | --- | --- | --- |

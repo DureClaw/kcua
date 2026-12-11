@@ -19,6 +19,18 @@ BANNED_SUFFIXES = (
     "naver.com", "coupang.com", "tiktok.com", "kakao.com", "kakaobank.com",
     "daum.net", "tistory.com", "melon.com",
 )
+CATEGORY_ALIASES = {
+    "커머스/쇼핑": "쇼핑/커머스",
+}
+MISSING_CATEGORY_BY_ID = {
+    "kcua-L1-003": "검색/포털",
+    "kcua-L2-006": "엔터/게임",
+    "kcua-L2-007": "쇼핑/커머스",
+    "kcua-L2-008": "쇼핑/커머스",
+    "kcua-L3-003": "여행/교통",
+    "kcua-L4-003": "검색/포털",
+    "kcua-L5-002": "엔터/게임",
+}
 PII_PATTERNS = {
     "email": re.compile(r"[A-Z0-9._%+-]+@[A-Z0-9.-]+\\.[A-Z]{2,}", re.I),
     "phone": re.compile(r"(?<!\\d)(?:01[016789]|02|0[3-6][1-5])[-. ]?\\d{3,4}[-. ]?\\d{4}(?!\\d)"),
@@ -61,12 +73,21 @@ def main() -> None:
     public, official_ids, excluded, pii_hits = [], [], [], []
     for task in tasks:
         tid = str(task.get("id") or task.get("task_id") or "")
+        instruction = str(task.get("task") or task.get("confirmed_task") or "")
         url = str(task.get("start_url") or task.get("website") or "")
         item = dict(task)
+        # Some development records use legacy field names.  Keep their original
+        # fields for provenance, while ensuring every public record has the
+        # canonical dataset keys consumed by JSONL clients.
+        item["id"] = tid
+        item["task"] = instruction
+        item["start_url"] = url
+        category = task.get("category") or MISSING_CATEGORY_BY_ID.get(tid) or "미분류"
+        item["category"] = CATEGORY_ALIASES.get(category, category)
         if is_banned(url):
             excluded.append({"id": tid, "site": task.get("site"), "start_url": url, "reason": "terms-risk family exclusion"})
             item["official"] = False
-            item["official_note"] = "공식 측정 제외: 사이트 약관상 자동화 제한 가능(네이버·쿠팡·틱톡·카카오 계열)"
+            item["official_note"] = "공식 측정 제외: 규칙은 네이버·쿠팡·틱톡·카카오 계열 제외. 이 공개본의 제외 12건은 모두 카카오 계열(다음, 다음카페, 티스토리, 멜론, 카카오뱅크)"
         else:
             item["official"] = True
             official_ids.append(tid)
@@ -89,7 +110,7 @@ def main() -> None:
         row["success_check"] = json.dumps(row["success_check"] or {}, ensure_ascii=False, sort_keys=True)
         jsonl_rows.append(json.dumps(row, ensure_ascii=False))
     (args.out / "tasks" / "kcua-dev-public.jsonl").write_text("\n".join(jsonl_rows) + "\n", encoding="utf-8")
-    excluded_md = ["# 공식 측정 제외 과제(공개본에는 포함) / Official-measurement exclusions", "", "These 12 development tasks are included in the public dataset but excluded from the official score because their Naver, Coupang, TikTok, or Kakao-related sites may restrict automated access under their terms. Anyone who runs them must independently check the applicable site terms and permissions before automation.", "", "이 12개 개발 과제는 공개본에는 포함하지만 네이버·쿠팡·틱톡·카카오 계열 사이트 약관상 자동화가 제한될 수 있어 공식 점수에서는 제외합니다. 이 과제를 실행하려는 사람은 자동화 전 해당 사이트의 약관과 허가 여부를 스스로 확인해야 합니다.", "", "| ID | Site | URL | Reason |", "| --- | --- | --- | --- |"]
+    excluded_md = ["# 공식 측정 제외 과제(공개본에는 포함) / Official-measurement exclusions", "", "Rule: exclude Naver, Coupang, TikTok, and Kakao-related sites. All 12 exclusions in this public release are Kakao-related (Daum, Daum Cafe, Tistory, Melon, and KakaoBank).", "", "규칙은 네이버·쿠팡·틱톡·카카오 계열 제외. 이 공개본의 제외 12건은 모두 카카오 계열(다음, 다음카페, 티스토리, 멜론, 카카오뱅크)입니다.", "", "| ID | Site | URL | Reason |", "| --- | --- | --- | --- |"]
     excluded_md += ["| {id} | {site} | {start_url} | {reason} |".format(**row) for row in excluded]
     (args.out / "tasks" / "EXCLUDED-SITES.md").write_text("\n".join(excluded_md) + "\n", encoding="utf-8")
     ids = sorted(str(t.get("id") or t.get("task_id")) for t in public)
