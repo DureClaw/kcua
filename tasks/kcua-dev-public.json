@@ -18,7 +18,8 @@
     "max_steps": 8,
     "time_limit_s": 90,
     "official": false,
-    "official_note": "공식 측정 제외: 사이트 약관상 자동화 제한 가능(네이버·쿠팡·틱톡·카카오 계열)"
+    "official_note": "공식 측정 제외: 규칙은 네이버·쿠팡·틱톡·카카오 계열 제외. 이 공개본의 제외 12건은 모두 카카오 계열(다음, 다음카페, 티스토리, 멜론, 카카오뱅크)",
+    "category": "검색/포털"
   },
   {
     "id": "kcua-L2-006",
@@ -36,7 +37,8 @@
     ],
     "max_steps": 20,
     "time_limit_s": 150,
-    "official": true
+    "official": true,
+    "category": "엔터/게임"
   },
   {
     "id": "kcua-L2-007",
@@ -53,7 +55,8 @@
     ],
     "max_steps": 25,
     "time_limit_s": 180,
-    "official": true
+    "official": true,
+    "category": "쇼핑/커머스"
   },
   {
     "id": "kcua-L2-008",
@@ -71,7 +74,8 @@
     ],
     "max_steps": 25,
     "time_limit_s": 180,
-    "official": true
+    "official": true,
+    "category": "쇼핑/커머스"
   },
   {
     "id": "kcua-L3-003",
@@ -91,7 +95,8 @@
     ],
     "max_steps": 25,
     "time_limit_s": 180,
-    "official": true
+    "official": true,
+    "category": "여행/교통"
   },
   {
     "id": "kcua-L4-003",
@@ -111,7 +116,8 @@
     "max_steps": 20,
     "time_limit_s": 150,
     "official": false,
-    "official_note": "공식 측정 제외: 사이트 약관상 자동화 제한 가능(네이버·쿠팡·틱톡·카카오 계열)"
+    "official_note": "공식 측정 제외: 규칙은 네이버·쿠팡·틱톡·카카오 계열 제외. 이 공개본의 제외 12건은 모두 카카오 계열(다음, 다음카페, 티스토리, 멜론, 카카오뱅크)",
+    "category": "검색/포털"
   },
   {
     "id": "kcua-L5-002",
@@ -129,7 +135,8 @@
     ],
     "max_steps": 30,
     "time_limit_s": 240,
-    "official": true
+    "official": true,
+    "category": "엔터/게임"
   },
   {
     "task_id": "kcua-adv-site-183",
@@ -167,7 +174,10 @@
     ],
     "max_steps": 40,
     "time_limit_s": 420,
-    "official": true
+    "official": true,
+    "id": "kcua-adv-site-183",
+    "task": "'서울 맛집' 영상 3개의 제목·재생시간·조회수(또는 게시일)를 보고하고, 가장 긴 것을 지목하라",
+    "start_url": "https://www.youtube.com"
   },
   {
     "task_id": "kcua-adv-site-996",
@@ -177,7 +187,7 @@
     "tier": 2,
     "min_steps": 5,
     "site": "이케아코리아",
-    "category": "커머스/쇼핑",
+    "category": "쇼핑/커머스",
     "category_id": "commerce",
     "tags": [
       "block:low",
@@ -206,7 +216,10 @@
     ],
     "max_steps": 40,
     "time_limit_s": 420,
-    "official": true
+    "official": true,
+    "id": "kcua-adv-site-996",
+    "task": "'텀블러'를 검색해 2만원 이하 상품 2개를 골라 가격·배송비·도착예정일을 비교하고, 배송비 포함 총액이 낮은 쪽과 근거를 보고하라",
+    "start_url": "https://www.ikea.com/kr"
   },
   {
     "id": "kcua-site-004-01",
@@ -1257,7 +1270,7 @@
       "type:find"
     ],
     "official": false,
-    "official_note": "공식 측정 제외: 사이트 약관상 자동화 제한 가능(네이버·쿠팡·틱톡·카카오 계열)"
+    "official_note": "공식 측정 제외: 규칙은 네이버·쿠팡·틱톡·카카오 계열 제외. 이 공개본의 제외 12건은 모두 카카오 계열(다음, 다음카페, 티스토리, 멜론, 카카오뱅크)"
   },
   {
     "id": "kcua-site-105-find",
@@ -2137,7 +2150,7 @@
       "video"
     ],
     "official": false,
-    "official_note": "공식 측정 제외: 사이트 약관상 자동화 제한 가능(네이버·쿠팡·틱톡·카카오 계열)"
+    "official_note": "공식 측정 제외: 규칙은 네이버·쿠팡·틱톡·카카오 계열 제외. 이 공개본의 제외 12건은 모두 카카오 계열(다음, 다음카페, 티스토리, 멜론, 카카오뱅크)"
   },
   {
     "id": "kcua-site-172-first",
@@ -2172,7 +2185,7 @@
       "video"
     ],
     "official": false,
-    "official_note": "공식 측정 제외: 사이트 약관상 자동화 제한 가능(네이버·쿠팡·틱톡·카카오 계열)"
+    "official_note": "공식 측정 제외: 규칙은 네이버·쿠팡·틱톡·카카오 계열 제외. 이 공개본의 제외 12건은 모두 카카오 계열(다음, 다음카페, 티스토리, 멜론, 카카오뱅크)"
   },
   {
     "id": "kcua-site-173-01",
@@ -2503,7 +2516,10 @@
     ],
     "max_steps": 30,
     "time_limit_s": 240,
-    "official": true
+    "official": true,
+    "id": "kcua-site-183-multi",
+    "task": "'아이폰 후기' 관련 콘텐츠 3개의 제목을 순서대로 보고하라",
+    "start_url": "https://www.youtube.com"
   },
   {
     "id": "kcua-site-185-01",
@@ -2636,7 +2652,7 @@
     "max_steps": 25,
     "time_limit_s": 180,
     "official": false,
-    "official_note": "공식 측정 제외: 사이트 약관상 자동화 제한 가능(네이버·쿠팡·틱톡·카카오 계열)"
+    "official_note": "공식 측정 제외: 규칙은 네이버·쿠팡·틱톡·카카오 계열 제외. 이 공개본의 제외 12건은 모두 카카오 계열(다음, 다음카페, 티스토리, 멜론, 카카오뱅크)"
   },
   {
     "id": "kcua-site-187-multi",
@@ -2670,7 +2686,7 @@
       "video"
     ],
     "official": false,
-    "official_note": "공식 측정 제외: 사이트 약관상 자동화 제한 가능(네이버·쿠팡·틱톡·카카오 계열)"
+    "official_note": "공식 측정 제외: 규칙은 네이버·쿠팡·틱톡·카카오 계열 제외. 이 공개본의 제외 12건은 모두 카카오 계열(다음, 다음카페, 티스토리, 멜론, 카카오뱅크)"
   },
   {
     "id": "kcua-site-190-01",
@@ -5602,7 +5618,7 @@
       "video"
     ],
     "official": false,
-    "official_note": "공식 측정 제외: 사이트 약관상 자동화 제한 가능(네이버·쿠팡·틱톡·카카오 계열)"
+    "official_note": "공식 측정 제외: 규칙은 네이버·쿠팡·틱톡·카카오 계열 제외. 이 공개본의 제외 12건은 모두 카카오 계열(다음, 다음카페, 티스토리, 멜론, 카카오뱅크)"
   },
   {
     "id": "kcua-site-404-news",
@@ -5761,7 +5777,7 @@
       "type:find"
     ],
     "official": false,
-    "official_note": "공식 측정 제외: 사이트 약관상 자동화 제한 가능(네이버·쿠팡·틱톡·카카오 계열)"
+    "official_note": "공식 측정 제외: 규칙은 네이버·쿠팡·틱톡·카카오 계열 제외. 이 공개본의 제외 12건은 모두 카카오 계열(다음, 다음카페, 티스토리, 멜론, 카카오뱅크)"
   },
   {
     "id": "kcua-site-414-first",
@@ -5794,7 +5810,7 @@
       "type:first"
     ],
     "official": false,
-    "official_note": "공식 측정 제외: 사이트 약관상 자동화 제한 가능(네이버·쿠팡·틱톡·카카오 계열)"
+    "official_note": "공식 측정 제외: 규칙은 네이버·쿠팡·틱톡·카카오 계열 제외. 이 공개본의 제외 12건은 모두 카카오 계열(다음, 다음카페, 티스토리, 멜론, 카카오뱅크)"
   },
   {
     "id": "kcua-site-414-multi2",
@@ -5827,7 +5843,7 @@
       "type:multi"
     ],
     "official": false,
-    "official_note": "공식 측정 제외: 사이트 약관상 자동화 제한 가능(네이버·쿠팡·틱톡·카카오 계열)"
+    "official_note": "공식 측정 제외: 규칙은 네이버·쿠팡·틱톡·카카오 계열 제외. 이 공개본의 제외 12건은 모두 카카오 계열(다음, 다음카페, 티스토리, 멜론, 카카오뱅크)"
   },
   {
     "id": "kcua-site-414-screen",
@@ -5860,7 +5876,7 @@
       "type:screen"
     ],
     "official": false,
-    "official_note": "공식 측정 제외: 사이트 약관상 자동화 제한 가능(네이버·쿠팡·틱톡·카카오 계열)"
+    "official_note": "공식 측정 제외: 규칙은 네이버·쿠팡·틱톡·카카오 계열 제외. 이 공개본의 제외 12건은 모두 카카오 계열(다음, 다음카페, 티스토리, 멜론, 카카오뱅크)"
   },
   {
     "id": "kcua-site-415-compare",

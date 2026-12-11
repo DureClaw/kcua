@@ -26,7 +26,7 @@ Hugging Face dataset: <https://huggingface.co/datasets/DureClaw/kcua>
 
 K-CUA measures browser agents on Korean websites with read-only information tasks. A task starts at a live public website and asks the agent to find, compare, or report information. Login, purchases, reservations, applications, CAPTCHA bypass, and browser fingerprint evasion are prohibited.
 
-This release contains all 253 development tasks (`tasks/kcua-dev-public.json`). Of these, 241 are `official: true` and define the official score; 12 Naver, Coupang, TikTok, and Kakao-related tasks are public but `official: false` because site terms may restrict automation. The scorer reports the 241-task official score first and the full 253-task result separately as a reference; anyone running the 12 non-official tasks must independently check the relevant site terms and permissions. It contains no evaluation metadata, screenshots, raw traces, browser profiles, cookies, credentials, task answers, or benchmark results. Live websites change; a run must timestamp its execution and must not treat a failed site as a model failure without reporting access conditions.
+This release contains all 253 development tasks (`tasks/kcua-dev-public.json`). Of these, 241 are `official: true` and define the official score; 12 tasks are public but `official: false` because site terms may restrict automation. The exclusion rule covers Naver, Coupang, TikTok, and Kakao-related sites; all 12 exclusions in this release are Kakao-related (Daum, Daum Cafe, Tistory, Melon, and KakaoBank). See `tasks/EXCLUDED-SITES.md`. The scorer reports the 241-task official score first and the full 253-task result separately as a reference; anyone running the 12 non-official tasks must independently check the relevant site terms and permissions. It contains no evaluation metadata, screenshots, raw traces, browser profiles, cookies, credentials, task answers, or benchmark results. Live websites change; a run must timestamp its execution and must not treat a failed site as a model failure without reporting access conditions.
 
 ## What is scored
 
@@ -69,7 +69,7 @@ Use the following citation:
 
 K-CUA는 한국 사이트에서 브라우저 에이전트가 읽기 전용 정보 찾기·비교·보고 과제를 얼마나 제대로 하는지 잽니다. 로그인, 결제, 예약, 지원 확정, CAPTCHA 우회, 브라우저 지문 위장은 금지합니다.
 
-공개본에는 개발 과제 253건이 있습니다. 이 중 241건은 `official: true`인 공식 점수 대상이고, 네이버·쿠팡·틱톡·카카오 계열 12건은 공개하지만 사이트 약관상 자동화 제한 가능성이 있어 `official: false`로 공식 측정에서 뺍니다. 채점기는 241건 공식 점수를 먼저, 253건 전체 점수를 참고로 따로 냅니다. 봉인·평가 세트는 비공개 채점 전용이며, 그 목록·정답·스크린샷·원시 실행 기록·브라우저 프로필·쿠키·자격 정보는 넣지 않았습니다.
+공개본에는 개발 과제 253건이 있습니다. 이 중 241건은 `official: true`인 공식 점수 대상이고, 12건은 공개하지만 사이트 약관상 자동화 제한 가능성이 있어 `official: false`로 공식 측정에서 뺍니다. 규칙은 네이버·쿠팡·틱톡·카카오 계열 제외이며, 이 공개본의 제외 12건은 모두 카카오 계열(다음, 다음카페, 티스토리, 멜론, 카카오뱅크)입니다(`tasks/EXCLUDED-SITES.md`). 채점기는 241건 공식 점수를 먼저, 253건 전체 점수를 참고로 따로 냅니다. 봉인·평가 세트는 비공개 채점 전용이며, 그 목록·정답·스크린샷·원시 실행 기록·브라우저 프로필·쿠키·자격 정보는 넣지 않았습니다.
 
 ## 포함물
 
